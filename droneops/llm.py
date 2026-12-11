@@ -107,6 +107,9 @@ class LocalLLM:
                 if data == "[DONE]":
                     break
                 ev = json.loads(data)
+                if ev.get("error"):  # LM Studio streams failures (e.g. memory guard) as an error event
+                    err = ev["error"]
+                    raise ServerError(err.get("message", str(err)) if isinstance(err, dict) else str(err))
                 if ev.get("usage"):
                     usage = ev["usage"]
                 for ch in ev.get("choices", []):
