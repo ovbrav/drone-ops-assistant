@@ -1,0 +1,13 @@
+# Daytime roof inspection next to a 300 ft cell tower, Class G, standard Remote ID drone.
+name = "Cell tower inspection"
+date = 2026-12-12
+takeoff_weight_lb = 2.0
+max_altitude_ft_agl = 620
+within_400ft_of_structure = true
+structure_height_ft = 300
+max_groundspeed_mph = 20
+time_of_day = "day"
+visibility_sm = 10
+airspace = "G"
+remote_id = "standard"
+last_test_or_training = 2026-02-14

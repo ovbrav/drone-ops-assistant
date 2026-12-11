@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "droneops"
+version = "0.1.0"
+description = "Local drone-ops assistant: FAA rules + project docs, answered with citations by a local LLM (LM Studio)."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Oliver" }]
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.5"]
+
+[project.scripts]
+droneops = "droneops.cli:main"
+
+[tool.setuptools]
+packages = ["droneops"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
+
+[tool.ruff.lint.per-file-ignores]
+"eval/make_questions.py" = ["E501", "E402"]
+"scripts/*" = ["E501"]
+"tests/*" = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

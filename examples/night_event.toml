@@ -1,0 +1,14 @@
+# Night shoot over a crowd near an airport: several problems on purpose.
+name = "Night festival over the crowd"
+date = 2026-12-12
+takeoff_weight_lb = 1.6
+max_altitude_ft_agl = 450
+time_of_day = "night"
+anti_collision_light_sm = 1
+airspace = "D"
+atc_authorization = false
+over_people = "crowd"
+category = 3
+exposed_rotating_parts = false
+remote_id = "module"
+last_test_or_training = 2024-05-01

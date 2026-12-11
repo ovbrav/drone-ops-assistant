@@ -1,0 +1,673 @@
+{
+ "source": "Electronic Code of Federal Regulations, Title 14 Parts 89 and 107",
+ "url": "https://www.ecfr.gov/current/title-14",
+ "as_of": "2026-12-09",
+ "note": "US federal regulations: public domain. Refresh with scripts/fetch_sources.py.",
+ "sections": [
+  {
+   "part": "89",
+   "section": "89.1",
+   "heading": "89.1 Definitions.",
+   "subpart": "Subpart A—General",
+   "text": "The following definitions apply to this part.\nDeclaration of compliance means a record submitted to the FAA by the producer of a standard remote identification unmanned aircraft or remote identification broadcast module to attest that all the requirements of subpart F of this part have been met.\nHome-built unmanned aircraft means an unmanned aircraft that an individual built solely for education or recreation."
+  },
+  {
+   "part": "89",
+   "section": "89.101",
+   "heading": "89.101 Applicability.",
+   "subpart": "Subpart B—Operating Requirement",
+   "text": "(a) Except as provided in paragraph (b) of this section, this subpart applies to the following:\n(1) Persons operating unmanned aircraft registered or required to be registered under part 47 or 48 of this chapter.\n(2) Persons operating foreign civil unmanned aircraft in the United States.\n(b) This subpart does not apply to unmanned aircraft operations under part 91 of this chapter that are transmitting ADS-B Out pursuant to § 91.225."
+  },
+  {
+   "part": "89",
+   "section": "89.105",
+   "heading": "89.105 Remote identification requirement.",
+   "subpart": "Subpart B—Operating Requirement",
+   "text": "Except as otherwise authorized by the Administrator or as provided in § 89.120, after September 16, 2023, no person may operate an unmanned aircraft within the airspace of the United States unless the operation meets the requirements of § 89.110 or § 89.115."
+  },
+  {
+   "part": "89",
+   "section": "89.110",
+   "heading": "89.110 Operation of standard remote identification unmanned aircraft.",
+   "subpart": "Subpart B—Operating Requirement",
+   "text": "Unless otherwise authorized by the Administrator, a person may comply with the remote identification requirement of § 89.105 by operating a standard remote identification unmanned aircraft under the following conditions:\n(a) Operational requirements. A person may operate a standard remote identification unmanned aircraft only if the person operating the standard remote identification unmanned aircraft ensures that all of the following conditions are met:\n(1) From takeoff to shutdown, the standard remote identification unmanned aircraft must broadcast the message elements of § 89.305.\n(2) The person manipulating the flight controls of the unmanned aircraft system must land the unmanned aircraft as soon as practicable if the standard remote identification unmanned aircraft is no longer broadcasting the message elements of § 89.305.\n(b) Standard remote identification unmanned aircraft requirements. A person may operate a standard remote identification unmanned aircraft only if the unmanned aircraft meets all of the following requirements:\n(1) Its serial number is listed on an FAA-accepted declaration of compliance, or the standard remote identification unmanned aircraft is covered by a design approval or production approval issued under part 21 of this chapter and meets the requirements of subpart F of this part.\n(2) Its remote identification equipment is functional and complies with the requirements of this part from takeoff to shutdown.\n(3) Its remote identification equipment and functionality have not been disabled.\n(4) The Certificate of Aircraft Registration of the unmanned aircraft used in the operation must include the serial number of the unmanned aircraft, as per applicable requirements of parts 47 and 48 of this chapter, or the serial number of the unmanned aircraft must be provided to the FAA in a notice of identification pursuant to § 89.130 prior to the operation."
+  },
+  {
+   "part": "89",
+   "section": "89.115",
+   "heading": "89.115 Alternative remote identification.",
+   "subpart": "Subpart B—Operating Requirement",
+   "text": "A person operating an unmanned aircraft that is not a standard remote identification unmanned aircraft may comply with the remote identification requirement of § 89.105 by meeting all of the requirements of either paragraph (a) or (b) of this section.\n(a) Remote identification broadcast modules. Unless otherwise authorized by the Administrator, a person may operate an unmanned aircraft that is not a standard remote identification unmanned aircraft if all of the following conditions are met:\n(1) Equipage. (i) The unmanned aircraft used in the operation must be equipped with a remote identification broadcast module that meets the requirements of § 89.320 and the serial number of the remote identification broadcast module must be listed on an FAA-accepted declaration of compliance.\n(ii) The Certificate of Aircraft Registration of the unmanned aircraft used in the operation must include the serial number of the remote identification broadcast module, as per applicable requirements of parts 47 and 48 of this chapter, or the serial number of the unmanned aircraft must be provided to the FAA in a notice of identification pursuant to § 89.130 prior to the operation.\n(2) Remote identification operating requirements. Unless otherwise authorized by the Administrator, a person may operate an unmanned aircraft under this paragraph (a) only if all of the following conditions are met:\n(i) From takeoff to shutdown, the person operating the unmanned aircraft must ensure that the remote identification broadcast module broadcasts the remote identification message elements of § 89.315 directly from the unmanned aircraft.\n(ii) The person manipulating the flight controls of the unmanned aircraft system must be able to see the unmanned aircraft at all times throughout the operation.\n(3) Pre-flight requirement. Prior to takeoff, the person manipulating the flight controls of the unmanned aircraft system must ensure the remote identification broadcast module is functioning in accordance with this subpart.\n(4) In-flight loss of remote identification broadcast. The person manipulating the flight controls of the unmanned aircraft system must land the unmanned aircraft as soon as practicable if the unmanned aircraft is no longer broadcasting the message elements of § 89.315.\n(b) Operations at FAA-recognized identification areas. Unless otherwise authorized by the Administrator, a person may operate an unmanned aircraft without remote identification equipment only if all of the following conditions are met:\n(1) The unmanned aircraft and the person manipulating the flight controls of the unmanned aircraft system remain within the boundaries of an FAA-recognized identification area throughout the operation; and\n(2) The person manipulating the flight controls of the unmanned aircraft system must be able to see the unmanned aircraft at all times throughout the operation."
+  },
+  {
+   "part": "89",
+   "section": "89.120",
+   "heading": "89.120 Operations for aeronautical research or to show compliance with regulations.",
+   "subpart": "Subpart B—Operating Requirement",
+   "text": "The Administrator may authorize operations without remote identification where the operation is solely for the purpose of aeronautical research or to show compliance with regulations."
+  },
+  {
+   "part": "89",
+   "section": "89.125",
+   "heading": "89.125 Automatic Dependent Surveillance-Broadcast (ADS-B) Out prohibition.",
+   "subpart": "Subpart B—Operating Requirement",
+   "text": "Automatic Dependent Surveillance-Broadcast (ADS-B) Out equipment cannot be used to comply with the remote identification requirements of this part."
+  },
+  {
+   "part": "89",
+   "section": "89.130",
+   "heading": "89.130 Confirmation of identification.",
+   "subpart": "Subpart B—Operating Requirement",
+   "text": "(a) Notification requirement. No person may operate a foreign registered civil unmanned aircraft with remote identification in the airspace of the United States unless, prior to the operation, the person submits a notice of identification in a form and manner acceptable to the Administrator. The notice of identification must include all of the following:\n(1) The name of the person operating the foreign registered civil unmanned aircraft in the United States, and, if applicable, the person's authorized representative.\n(2) The physical address of the person operating the foreign registered civil unmanned aircraft in the United States, and, if applicable, the physical address for the person's authorized representative. If the operator or authorized representative does not receive mail at the physical address, a mailing address must also be provided.\n(3) The telephone number(s) where the person operating the foreign registered civil unmanned aircraft in the United States, and, if applicable, the person's authorized representative can be reached while in the United States.\n(4) The email address of the person operating the foreign registered civil unmanned aircraft in the United States, and, if applicable, the email address of the person's authorized representative.\n(5) The unmanned aircraft manufacturer and model name.\n(6) The serial number of the unmanned aircraft or remote identification broadcast module.\n(7) The country of registration of the unmanned aircraft.\n(8) The registration number.\n(b) Issuance of a Confirmation of Identification. (1) The FAA will issue a Confirmation of Identification upon completion of the notification requirements provided in paragraph (a) of this section.\n(2) The filing of a notification under paragraph (a) of this section and the Confirmation of Identification issued under paragraph (b)(1) of this section do not have the effect of United States aircraft registration.\n(c) Proof of notification. No person may operate a foreign registered civil unmanned aircraft with remote identification in the United States unless the person obtains a Confirmation of Identification under paragraph (b)(1) of this section, maintains such Confirmation of Identification at the unmanned aircraft's control station, and produces the Confirmation of Identification when requested by the FAA or a law enforcement officer.\n(d) Requirement to maintain current information. The holder of a Confirmation of Identification must ensure that the information provided under paragraph (a) of this section remains accurate and must update the information prior to operating a foreign registered civil unmanned aircraft in the United States."
+  },
+  {
+   "part": "89",
+   "section": "89.201",
+   "heading": "89.201 Applicability.",
+   "subpart": "Subpart C—FAA-Recognized Identification Areas",
+   "text": "This subpart prescribes procedural requirements to establish an FAA-recognized identification area."
+  },
+  {
+   "part": "89",
+   "section": "89.205",
+   "heading": "89.205 Eligibility.",
+   "subpart": "Subpart C—FAA-Recognized Identification Areas",
+   "text": "Only the following persons are eligible to apply for the establishment of an FAA-recognized identification area under this subpart:\n(a) A community-based organization recognized by the Administrator.\n(b) An educational institution, including primary and secondary educational institutions, trade schools, colleges, and universities."
+  },
+  {
+   "part": "89",
+   "section": "89.210",
+   "heading": "89.210 Requests for establishment of an FAA-recognized identification area.",
+   "subpart": "Subpart C—FAA-Recognized Identification Areas",
+   "text": "(a) Application. An eligible person requesting the establishment of an FAA-recognized identification area under this subpart may submit an application in a form and manner acceptable to the Administrator.\n(b) Required documentation. A request under this subpart must contain all of the following information:\n(1) The name of the eligible person under § 89.205.\n(2) The name of the individual making the request on behalf of the eligible person.\n(3) A declaration that the individual making the request has the authority to act on behalf of the community-based organization or educational institution.\n(4) The name and contact information of the primary point of contact for communications with the FAA.\n(5) The physical address of the proposed FAA-recognized identification area.\n(6) The location of the proposed FAA-recognized identification area in a form and manner prescribed by the Administrator.\n(7) If applicable, a copy of any existing letter of agreement regarding the flying site.\n(8) Description of the intended purpose of the FAA-recognized identification area and why the proposed FAA-recognized identification area is necessary for that purpose.\n(9) Any other information required by the Administrator."
+  },
+  {
+   "part": "89",
+   "section": "89.215",
+   "heading": "89.215 Approval of FAA-recognized identification areas.",
+   "subpart": "Subpart C—FAA-Recognized Identification Areas",
+   "text": "The Administrator will assess applications for FAA-recognized identification areas and may require additional information or documentation, as needed, to supplement an application. The Administrator will approve or deny an application, and may take into consideration matters such as, but not limited to:\n(a) The existence of any FAA established flight or airspace restriction limiting the operation of unmanned aircraft systems, such as special use airspace designations under part 73 of this chapter, temporary flight restrictions issued under part 91 of this chapter, or any other special flight rule, restriction or regulation in this chapter limiting the operation of unmanned aircraft systems in the interest of safety, efficiency, national security and/or homeland security, which overlaps with the proposed FAA-recognized identification area.\n(b) The safe and efficient use of airspace by other aircraft.\n(c) The safety and security of persons or property on the ground.\n(d) The need for an FAA-recognized identification area in the proposed location and proximity of other FAA-recognized identification areas."
+  },
+  {
+   "part": "89",
+   "section": "89.220",
+   "heading": "89.220 Amendment.",
+   "subpart": "Subpart C—FAA-Recognized Identification Areas",
+   "text": "(a) From the time of application until expiration or termination of an FAA-recognized identification area, any change to the information submitted in the application including but not limited to a change to the point of contact for the FAA-recognized identification area or a change to the FAA-recognized identification area's organizational affiliation must be submitted to the FAA within 10 calendar days of the change.\n(b) If the person who has been granted an FAA-recognized identification area wishes to change the geographic boundaries of the FAA-recognized identification area, the person must submit a request describing the change to the FAA for review. The geographic boundaries of the FAA-recognized identification area will not change unless the requested change is approved in accordance with § 89.215.\n(c) The establishment of an FAA-recognized identification area is subject to ongoing review in accordance with § 89.215 by the Administrator that may result in the termination of the FAA-recognized identification area pursuant to § 89.230 or modification of the FAA-recognized identification area."
+  },
+  {
+   "part": "89",
+   "section": "89.225",
+   "heading": "89.225 Duration of an FAA-recognized identification area.",
+   "subpart": "Subpart C—FAA-Recognized Identification Areas",
+   "text": "(a) Duration. Except as otherwise provided in this subpart, an FAA-recognized identification area will be in effect for 48 calendar months after the date the FAA approves the request for establishment of an FAA-recognized identification area.\n(b) Renewal. A person wishing to renew an FAA-recognized identification area must submit a request for renewal no later than 120 days prior to the expiration of the FAA-recognized identification area in a form and manner acceptable to the Administrator. The Administrator may deny requests submitted after that deadline or requests submitted after the expiration."
+  },
+  {
+   "part": "89",
+   "section": "89.230",
+   "heading": "89.230 Expiration and termination.",
+   "subpart": "Subpart C—FAA-Recognized Identification Areas",
+   "text": "(a) Expiration. Unless renewed, an FAA-recognized identification area issued under this subpart will expire automatically and will have no further force or effect as of the day that immediately follows the date of expiration.\n(b) Termination prior to expiration—(1) Termination by request. An individual identified as the point of contact for an approved FAA-recognized identification area may submit a request to the Administrator to terminate that FAA-recognized identification area.\n(2) Termination by FAA. (i) The FAA may terminate an FAA-recognized identification area upon a finding that—\n(A) The FAA-recognized identification area may pose a risk to aviation safety, public safety, homeland security, or national security;\n(B) The FAA-recognized identification area is no longer associated with a person eligible for an FAA-recognized identification area; or\n(C) The person who submitted a request for establishment of an FAA-recognized identification area provided false or misleading information during the submission, amendment, or renewal process.\n(ii) The Administrator will notify the primary point of contact of the decision to terminate the FAA-recognized identification area and the reasons for the termination. Except as provided in paragraph (c) of this section, if the FAA terminates an FAA-recognized identification area based upon a finding that the FAA-recognized identification area may pose a risk to aviation safety, public safety, homeland security, or national security, that area will no longer be eligible to be an FAA-recognized identification area for as long as those conditions remain in effect.\n(c) Petition to reconsider the FAA's decision to terminate an FAA-recognized identification area. No later than 30 calendar days after the termination of an FAA-recognized identification area, a person may petition the Administrator for reconsideration of the decision. The petition must state the reasons justifying the request for reconsideration and include any supporting documentation. Upon consideration of the information submitted by the petitioner, the Administrator will notify the petitioner of the decision on the request for reconsideration.\n(d) Inapplicability of part 13, subpart D, of this chapter. Part 13, subpart D, of this chapter does not apply to the procedures of paragraphs (b) and (c) of this section."
+  },
+  {
+   "part": "89",
+   "section": "89.301",
+   "heading": "89.301 Applicability.",
+   "subpart": "Subpart D—Requirements for Standard Remote Identification Unmanned Aircraft and Remote Identification Broadcast Modules",
+   "text": "This subpart prescribes the minimum message element set and minimum performance requirements for standard remote identification unmanned aircraft and remote identification broadcast modules."
+  },
+  {
+   "part": "89",
+   "section": "89.305",
+   "heading": "89.305 Minimum message elements broadcast by standard remote identification unmanned aircraft.",
+   "subpart": "Subpart D—Requirements for Standard Remote Identification Unmanned Aircraft and Remote Identification Broadcast Modules",
+   "text": "A standard remote identification unmanned aircraft must be capable of broadcasting the following remote identification message elements:\n(a) The identity of the unmanned aircraft, consisting of:\n(1) A serial number assigned to the unmanned aircraft by the person responsible for the production of the standard remote identification unmanned aircraft; or\n(2) A session ID.\n(b) An indication of the latitude and longitude of the control station.\n(c) An indication of the geometric altitude of the control station.\n(d) An indication of the latitude and longitude of the unmanned aircraft.\n(e) An indication of the geometric altitude of the unmanned aircraft.\n(f) An indication of the velocity of the unmanned aircraft.\n(g) A time mark identifying the Coordinated Universal Time (UTC) time of applicability of a position source output.\n(h) An indication of the emergency status of the unmanned aircraft."
+  },
+  {
+   "part": "89",
+   "section": "89.310",
+   "heading": "89.310 Minimum performance requirements for standard remote identification unmanned aircraft.",
+   "subpart": "Subpart D—Requirements for Standard Remote Identification Unmanned Aircraft and Remote Identification Broadcast Modules",
+   "text": "A standard remote identification unmanned aircraft must meet the following minimum performance requirements:\n(a) Control station location. The location of the control station of the unmanned aircraft must be generated and encoded into the message elements and must correspond to the location of the person manipulating the flight controls of the unmanned aircraft system.\n(b) Time mark. The time mark message element must be synchronized with all other remote identification message elements.\n(c) Self-testing and monitoring. (1) Prior to takeoff, the unmanned aircraft must automatically test the remote identification functionality and notify the person manipulating the flight controls of the unmanned aircraft system of the result of the test.\n(2) The unmanned aircraft must not be able to take off if the remote identification equipment is not functional.\n(3) The unmanned aircraft must continuously monitor the remote identification functionality from takeoff to shutdown and must provide notification of malfunction or failure to the person manipulating the flight controls of the unmanned aircraft system.\n(d) Tamper resistance. The unmanned aircraft must be designed and produced in a way that reduces the ability of a person to tamper with the remote identification functionality.\n(e) Error correction. The remote identification equipment must incorporate error correction in the broadcast of the message elements in § 89.305.\n(f) Interference considerations. The remote identification equipment must not interfere with other systems or equipment installed on the unmanned aircraft, and other systems or equipment installed on the unmanned aircraft must not interfere with the remote identification equipment.\n(g) Message broadcast. (1) The unmanned aircraft must be capable of broadcasting the message elements in § 89.305 using a non-proprietary broadcast specification and using radio frequency spectrum compatible with personal wireless devices in accordance with 47 CFR part 15, where operations may occur without an FCC individual license.\n(2) Any broadcasting device used to meet the requirements of this section must be integrated into the unmanned aircraft without modification to its authorized radio frequency parameters and designed to maximize the range at which the broadcast can be received, while complying with 47 CFR part 15 and any other applicable laws in effect as of the date the declaration of compliance is submitted to the FAA for acceptance.\n(h) Message elements performance requirements. (1) The reported geometric position of the unmanned aircraft and the control station must be accurate to within 100 feet of the true position, with 95 percent probability.\n(2) The reported geometric altitude of the control station must be accurate to within 15 feet of the true geometric altitude, with 95 percent probability.\n(3) The reported geometric altitude of the unmanned aircraft must be accurate to within 150 feet of the true geometric altitude, with 95 percent probability.\n(4) The unmanned aircraft must broadcast the latitude, longitude, and geometric altitude of the unmanned aircraft and its control station no later than 1.0 seconds from the time of measurement to the time of broadcast.\n(5) The unmanned aircraft must broadcast the message elements at a rate of at least 1 message per second.\n(i) Take-off limitation. The unmanned aircraft must not be able to take off unless it is broadcasting the message elements in § 89.305."
+  },
+  {
+   "part": "89",
+   "section": "89.315",
+   "heading": "89.315 Minimum message elements broadcast by remote identification broadcast modules.",
+   "subpart": "Subpart D—Requirements for Standard Remote Identification Unmanned Aircraft and Remote Identification Broadcast Modules",
+   "text": "Remote identification broadcast modules must be capable of broadcasting the following remote identification message elements:\n(a) The identity of the unmanned aircraft, consisting of the serial number assigned to the remote identification broadcast module by the person responsible for the production of the remote identification broadcast module.\n(b) An indication of the latitude and longitude of the unmanned aircraft.\n(c) An indication of the geometric altitude of the unmanned aircraft.\n(d) An indication of the velocity of the unmanned aircraft.\n(e) An indication of the latitude and longitude of the take-off location of the unmanned aircraft.\n(f) An indication of the geometric altitude of the take-off location of the unmanned aircraft.\n(g) A time mark identifying the Coordinated Universal Time (UTC) time of applicability of a position source output."
+  },
+  {
+   "part": "89",
+   "section": "89.320",
+   "heading": "89.320 Minimum performance requirements for remote identification broadcast modules.",
+   "subpart": "Subpart D—Requirements for Standard Remote Identification Unmanned Aircraft and Remote Identification Broadcast Modules",
+   "text": "Remote identification broadcast modules must meet the following minimum performance requirements:\n(a) Take-off location. The remote identification broadcast module must be capable of determining the take-off location of the unmanned aircraft.\n(b) Time mark. The time mark message element must be synchronized with all other remote identification message elements.\n(c) Self-testing and monitoring. (1) Prior to take-off, the remote identification broadcast module must automatically test the remote identification functionality and notify the person manipulating the flight controls of the unmanned aircraft system of the result of the test.\n(2) The remote identification broadcast module must continuously monitor the remote identification functionality from takeoff to shutdown and must provide notification of malfunction or failure to the person manipulating the flight controls of the unmanned aircraft system.\n(d) Tamper resistance. The remote identification broadcast module must be designed and produced in a way that reduces the ability of a person to tamper with the remote identification functionality.\n(e) Error correction. The remote identification broadcast module must incorporate error correction in the broadcast of the message elements in § 89.315.\n(f) Interference considerations. The remote identification broadcast module must not interfere with other systems or equipment installed on compatible unmanned aircraft, and other systems or equipment installed on compatible unmanned aircraft must not interfere with the remote identification equipment.\n(g) Message broadcast. (1) The remote identification broadcast module must be capable of broadcasting the message elements in § 89.315 using a non-proprietary broadcast specification and using radio frequency spectrum compatible with personal wireless devices in accordance with 47 CFR part 15, where operations may occur without an FCC individual license.\n(2) The remote identification broadcast module must be designed to maximize the range at which the broadcast can be received, while complying with 47 CFR part 15 and any other applicable laws in effect as of the date the declaration of compliance is submitted to the FAA for acceptance.\n(h) Message elements performance requirements. (1) The reported geometric position of the unmanned aircraft must be accurate to within 100 feet of the true position, with 95 percent probability.\n(2) The reported geometric altitude of the unmanned aircraft must be accurate to within 150 feet of the true geometric altitude, with 95 percent probability.\n(3) The reported geometric position of the take-off location must be accurate to within 100 feet of the true geometric position, with 95 percent probability.\n(4) The reported geometric altitude of the take-off location must be accurate to within 150 feet of the true geometric altitude, with 95 percent probability.\n(5) The remote identification broadcast module must broadcast the latitude, longitude, and geometric altitude of the unmanned aircraft no later than 1.0 seconds from the time of measurement to the time of broadcast.\n(6) The remote identification broadcast module must broadcast the message elements at a rate of at least 1 message per second."
+  },
+  {
+   "part": "89",
+   "section": "89.401",
+   "heading": "89.401 Applicability.",
+   "subpart": "Subpart E—Means of Compliance",
+   "text": "This subpart prescribes—\n(a) Requirements for means of compliance with subpart D of this part.\n(b) Procedural requirements for the submission and acceptance of means of compliance used in the design and production of standard remote identification unmanned aircraft or remote identification broadcast modules to ensure they meet the minimum performance requirements of this part.\n(c) Rules governing persons submitting means of compliance for FAA acceptance."
+  },
+  {
+   "part": "89",
+   "section": "89.405",
+   "heading": "89.405 Submission of a means of compliance for FAA acceptance.",
+   "subpart": "Subpart E—Means of Compliance",
+   "text": "(a) Eligibility. Any person may submit a means of compliance for acceptance by the FAA.\n(b) Required information. A person requesting acceptance of a means of compliance must submit the following information to the FAA in a form and manner acceptable to the Administrator:\n(1) The name of the person or entity submitting the means of compliance, the name of the main point of contact for communications with the FAA, the physical address, email address, and other contact information.\n(2) A detailed description of the means of compliance.\n(3) An explanation of how the means of compliance addresses all of the minimum performance requirements established in subpart D of this part so that any standard remote identification unmanned aircraft or remote identification broadcast module designed and produced in accordance with such means of compliance meets the remote identification requirements of this part.\n(4) Any substantiating material the person wishes the FAA to consider as part of the request.\n(c) Testing and validation. A means of compliance submitted for acceptance by the FAA must include testing and validation procedures for persons responsible for the production of standard remote identification unmanned aircraft or remote identification broadcast modules to demonstrate through analysis, ground test, or flight test, as appropriate, how the standard remote identification unmanned aircraft or the remote identification broadcast module performs its intended functions and meets the requirements in subpart D of this part, including any applicable FAA performance requirements for radio station operation."
+  },
+  {
+   "part": "89",
+   "section": "89.410",
+   "heading": "89.410 Acceptance of a means of compliance.",
+   "subpart": "Subpart E—Means of Compliance",
+   "text": "(a) A person requesting acceptance of a means of compliance must demonstrate to the Administrator that the means of compliance addresses all of the requirements of subparts D and E of this part, and that any standard remote identification unmanned aircraft or remote identification broadcast module designed and produced in accordance with such means of compliance would meet the performance requirements of subpart D of this part.\n(b) The Administrator will evaluate a means of compliance that is submitted to the FAA and may request additional information or documentation, as needed, to supplement the submission.\n(c) If the Administrator determines the person has demonstrated that the means of compliance meets the requirements of subparts D and E of this part, the FAA will notify the person that the Administrator has accepted the means of compliance."
+  },
+  {
+   "part": "89",
+   "section": "89.415",
+   "heading": "89.415 Rescission.",
+   "subpart": "Subpart E—Means of Compliance",
+   "text": "(a) Rescission of an FAA-accepted means of compliance. (1) A means of compliance is subject to ongoing review by the Administrator. The Administrator may rescind acceptance of a means of compliance if the Administrator determines that a means of compliance does not meet any or all of the requirements of subpart D or E of this part.\n(2) The Administrator will publish a notice of rescission in the Federal Register.\n(b) Inapplicability of part 13, subpart D, of this chapter. Part 13, subpart D, of this chapter does not apply to the procedures of paragraph (a) of this section."
+  },
+  {
+   "part": "89",
+   "section": "89.420",
+   "heading": "89.420 Record retention.",
+   "subpart": "Subpart E—Means of Compliance",
+   "text": "A person who submits a means of compliance that is accepted by the Administrator under this subpart must retain the following information for as long as the means of compliance is accepted plus an additional 24 calendar months, and must make available for inspection by the Administrator the following:\n(a) All documentation and substantiating data submitted to the FAA for acceptance of the means of compliance.\n(b) Records of all test procedures, methodology, and other procedures, as applicable.\n(c) Any other information necessary to justify and substantiate how the means of compliance enables compliance with the remote identification requirements of this part."
+  },
+  {
+   "part": "89",
+   "section": "89.501",
+   "heading": "89.501 Applicability.",
+   "subpart": "Subpart F— Remote Identification Design and Production",
+   "text": "(a) This subpart prescribes—\n(1) Requirements for the design and production of unmanned aircraft with remote identification produced for operation in the airspace of the United States.\n(2) Requirements for the design and production of remote identification broadcast modules.\n(3) Procedural requirements for the submission, acceptance, and rescission of declarations of compliance.\n(4) Rules governing persons submitting declarations of compliance for FAA acceptance under this part.\n(b) Except as provided in paragraph (c) of this section, this subpart applies to the design and production of all unmanned aircraft operated in the airspace of the United States.\n(c) Except for unmanned aircraft designed and produced to be standard remote identification unmanned aircraft, this subpart does not apply to the design or production of:\n(1) Home-built unmanned aircraft.\n(2) Unmanned aircraft of the United States Government.\n(3) Unmanned aircraft that weigh 0.55 pounds or less on takeoff, including everything that is on board or otherwise attached to the aircraft.\n(4) Unmanned aircraft designed or produced exclusively for the purpose of aeronautical research or to show compliance with regulations."
+  },
+  {
+   "part": "89",
+   "section": "89.505",
+   "heading": "89.505 Serial numbers.",
+   "subpart": "Subpart F— Remote Identification Design and Production",
+   "text": "No person may produce a standard remote identification unmanned aircraft under § 89.510 or § 89.515 or a remote identification broadcast module under § 89.520, unless the producer assigns to the unmanned aircraft or remote identification broadcast module a serial number that complies with ANSI/CTA-2063-A. ANSI/CTA-2063-A, Small Unmanned Aerial Systems Serial Numbers (September 2019) is incorporated by reference into this section with the approval of the Director of the Office of the Federal Register under 5 U.S.C. 552(a) and 1 CFR part 51. All approved material is available for inspection at the FAA's Office of Rulemaking (ARM-1), 800 Independence Avenue SW, Washington, DC 20590 (telephone 202-267-9677) and is available from Consumer Technology Association (CTA), 1919 South Eads Street, Arlington, VA 22202, CTA@CTA.tech, 703-907-7600 or at https://www.cta.tech. It is also available for inspection at the National Archives and Records Administration (NARA). For information on the availability of this material at NARA, email fedreg.legal@nara.gov, or go to www.archives.gov/federal-register/cfr/ibr-locations.html."
+  },
+  {
+   "part": "89",
+   "section": "89.510",
+   "heading": "89.510 Production requirements for unmanned aircraft produced under a design approval or production approval issued under part 21 of this chapter.",
+   "subpart": "Subpart F— Remote Identification Design and Production",
+   "text": "After September 16, 2022, no person may produce an unmanned aircraft for operation in the airspace of the United States under a design approval or production approval issued under part 21 of this chapter unless:\n(a) All applicable requirements of part 21 of this chapter are met; and\n(b) The unmanned aircraft is—\n(1) Designed and produced to meet the minimum performance requirements for standard remote identification unmanned aircraft established in § 89.310 in accordance with an FAA-accepted means of compliance; or\n(2) Equipped with Automatic Dependent Surveillance-Broadcast (ADS-B) Out equipment that meets the requirements of § 91.225 of this chapter."
+  },
+  {
+   "part": "89",
+   "section": "89.515",
+   "heading": "89.515 Production requirements for unmanned aircraft without design approval or production approval issued under part 21 of this chapter.",
+   "subpart": "Subpart F— Remote Identification Design and Production",
+   "text": "Except as provided in § 89.510, after September 16, 2022, no person may produce an unmanned aircraft for operation in the airspace of the United States unless—\n(a) The unmanned aircraft is designed and produced to meet the minimum performance requirements for standard remote identification unmanned aircraft established in § 89.310 in accordance with an FAA-accepted means of compliance; and\n(b) All of the following conditions are met:\n(1) Inspection requirements for production of standard unmanned aircraft. A person responsible for the production of standard remote identification unmanned aircraft must, upon request, allow the Administrator to inspect the person's facilities, technical data, and any standard remote identification unmanned aircraft the person produces, and to witness any tests necessary to determine compliance with this subpart.\n(2) Audit requirements. A person responsible for the production of standard remote identification unmanned aircraft must cause independent audits to be performed on a recurring basis, and additionally whenever the FAA provides notice of noncompliance or potential noncompliance, to demonstrate the unmanned aircraft listed under a declaration of compliance meet the requirements of this subpart. The person responsible for the production of standard remote identification unmanned aircraft must provide the results of all such audits to the FAA upon request.\n(3) Product support and notification. A person responsible for the production of standard remote identification unmanned aircraft must maintain product support and notification procedures to notify the public and the FAA of any defect or condition that causes an unmanned aircraft to no longer meet the requirements of this subpart, within 15 calendar days of the date the person becomes aware of the defect or condition."
+  },
+  {
+   "part": "89",
+   "section": "89.520",
+   "heading": "89.520 Production requirements for remote identification broadcast modules.",
+   "subpart": "Subpart F— Remote Identification Design and Production",
+   "text": "After April 21, 2021, no person may produce remote identification broadcast modules unless:\n(a) The remote identification broadcast module is designed and produced to meet the minimum performance requirements for remote identification broadcast modules established in § 89.320 in accordance with an FAA-accepted means of compliance; and\n(b) All of the following conditions are met:\n(1) Inspection requirements for production of remote identification broadcast modules. A person responsible for the production of remote identification broadcast modules must, upon request, allow the Administrator to inspect the person's facilities, technical data, and any remote identification broadcast modules the person produces, and to witness any tests necessary to determine compliance with this subpart.\n(2) Audit requirements. A person responsible for the production of remote identification broadcast modules must cause independent audits to be performed on a recurring basis, and additionally whenever the FAA provides notice of noncompliance or potential noncompliance, to demonstrate the remote identification broadcast modules listed under a declaration of compliance meet the requirements of this subpart. The person responsible for the production of remote identification broadcast modules must provide the results of all such audits to the FAA upon request.\n(3) Product support and notification. A person responsible for the production of remote identification broadcast modules must maintain product support and notification procedures to notify the public and the FAA of any defect or condition that causes the remote identification broadcast module to no longer meet the requirements of this subpart, within 15 calendar days of the date the person becomes aware of the defect or condition.\n(4) Instructions. A person responsible for the production of a remote identification broadcast module must make available instructions for installing and operating the remote identification broadcast module to any person operating an unmanned aircraft with the remote identification broadcast module."
+  },
+  {
+   "part": "89",
+   "section": "89.525",
+   "heading": "89.525 Labeling.",
+   "subpart": "Subpart F— Remote Identification Design and Production",
+   "text": "(a) No person may produce a standard remote identification unmanned aircraft under § 89.515 unless it displays a label indicating that the unmanned aircraft meets the requirements of this part. The label must be in English and be legible, prominent, and permanently affixed to the unmanned aircraft.\n(b) No person may produce a remote identification broadcast module under § 89.520 unless it displays a label indicating that the equipment meets the requirements of this part. The label must be in English and be legible, prominent, and permanently affixed to the broadcast module."
+  },
+  {
+   "part": "89",
+   "section": "89.530",
+   "heading": "89.530 Submission of a declaration of compliance for FAA acceptance.",
+   "subpart": "Subpart F— Remote Identification Design and Production",
+   "text": "(a) Eligibility. A person responsible for the production of a standard remote identification unmanned aircraft under § 89.515 or a remote identification broadcast module under § 89.520 must submit a declaration of compliance for acceptance by the FAA.\n(b) Required information for standard remote identification unmanned aircraft. The person responsible for the production of a standard remote identification unmanned aircraft requesting acceptance of a declaration of compliance must declare that the unmanned aircraft complies with the requirements of this subpart by submitting a declaration of compliance to the FAA in a form and manner acceptable to the Administrator. The declaration must include at a minimum the following information:\n(1) The name, physical address, telephone number, and email address of the person responsible for production of the unmanned aircraft.\n(2) The unmanned aircraft's make and model.\n(3) The unmanned aircraft's serial number, or the range of serial numbers for which the person responsible for production is declaring compliance.\n(4) The FCC Identifier of the 47 CFR part 15-compliant radio frequency equipment used and integrated into the unmanned aircraft.\n(5) The means of compliance used in the design and production of the unmanned aircraft.\n(6) Whether the declaration of compliance is an initial declaration or an amended declaration, and if the declaration of compliance is an amended declaration, the reason for the amendment.\n(7) A declaration that the person responsible for the production of the unmanned aircraft:\n(i) Can demonstrate that the unmanned aircraft was designed and produced to meet the minimum performance requirements of § 89.310 by using an FAA-accepted means of compliance.\n(ii) Complies with the requirements of § 89.515(b).\n(8) A statement that 47 CFR part 15-compliant radio frequency equipment is used and is integrated into the unmanned aircraft without modification to its authorized radio frequency parameters.\n(c) Required information for remote identification broadcast modules. The person responsible for the production of a remote identification broadcast module under § 89.520 that is requesting acceptance of a declaration of compliance must declare that the remote identification broadcast module complies with the requirements of this subpart by submitting a declaration of compliance to the FAA in a form and manner acceptable to the Administrator. The declaration must include at a minimum the following information:\n(1) The name, physical address, telephone number, and email address of the person responsible for production of the remote identification broadcast module.\n(2) The remote identification broadcast module's make and model.\n(3) The remote identification broadcast module's serial number, or the range of serial numbers for which the person responsible for production is declaring compliance.\n(4) The FCC Identifier of the 47 CFR part 15-compliant radio frequency equipment used and integrated into the remote identification broadcast module.\n(5) The means of compliance used in the design and production of the remote identification broadcast module.\n(6) Whether the declaration of compliance is an initial declaration or an amended declaration, and if the declaration of compliance is an amended declaration, the reason for the amendment.\n(7) A declaration that the person responsible for the production of the remote identification broadcast module:\n(i) Can demonstrate that the remote identification broadcast module was designed and produced to meet the minimum performance requirements of § 89.320 by using an FAA-accepted means of compliance.\n(ii) Complies with the requirements of § 89.520(b).\n(8) A statement that 47 CFR part 15-compliant radio frequency equipment is used and is integrated into the remote identification broadcast module without modification to its authorized radio frequency parameters, and a statement that instructions have been provided for installation of 47 CFR part 15-compliant remote identification broadcast module without modification to the broadcast module's authorized radio frequency parameters."
+  },
+  {
+   "part": "89",
+   "section": "89.535",
+   "heading": "89.535 Acceptance of a declaration of compliance.",
+   "subpart": "Subpart F— Remote Identification Design and Production",
+   "text": "(a) The Administrator will evaluate a declaration of compliance that is submitted to the FAA and may request additional information or documentation, as needed, to supplement the declaration of compliance.\n(b) If the Administrator determines that the submitter has demonstrated compliance with the requirements of this subpart, the FAA will notify the submitter that the Administrator has accepted the declaration of compliance."
+  },
+  {
+   "part": "89",
+   "section": "89.540",
+   "heading": "89.540 Rescission and reconsideration.",
+   "subpart": "Subpart F— Remote Identification Design and Production",
+   "text": "(a) Rescission of the FAA's acceptance of a declaration of compliance. (1) A declaration of compliance is subject to ongoing review by the Administrator. The Administrator may rescind acceptance of a declaration of compliance under circumstances including but not limited to the following:\n(i) A standard remote identification unmanned aircraft or remote identification broadcast module listed under an accepted declaration of compliance does not meet the minimum performance requirements of § 89.310 or § 89.320.\n(ii) A previously FAA-accepted declaration of compliance does not meet a requirement of this subpart; or\n(iii) The FAA rescinds acceptance of the means of compliance listed in an FAA-accepted declaration of compliance.\n(2) The Administrator will notify the person who submitted the FAA-accepted declaration of compliance of any issue of noncompliance.\n(3) If the Administrator determines that it is in the public interest, prior to rescinding acceptance of a declaration of compliance, the Administrator may provide a reasonable period of time for the person who submitted the declaration of compliance to remediate the noncompliance. A failure to remediate the noncompliance constitutes cause for rescission of the FAA's acceptance of the declaration of compliance.\n(4) The Administrator will notify the person who submitted the declaration of compliance of the decision to rescind acceptance of the declaration of compliance by publishing a notice of rescission in the Federal Register.\n(b) Petition to reconsider the FAA's decision to rescind acceptance of a declaration of compliance. (1) The person who submitted the FAA-accepted declaration of compliance or any person adversely affected by the rescission of the Administrator's acceptance of a declaration of compliance may petition for a reconsideration of the decision by submitting a request to the FAA in a form and manner acceptable to the Administrator within 60 calendar days of the date of publication in the Federal Register of notification of rescission.\n(2) A petition to reconsider the rescission of the Administrator's acceptance of a declaration of compliance must show that the petitioner is an interested party and has been adversely affected by the decision of the FAA. The petition must also demonstrate at least one of the following:\n(i) The petitioner adduces a significant additional fact not previously presented to the FAA.\n(ii) The Administrator made a material error of fact in the decision to rescind acceptance of the declaration of compliance.\n(iii) The Administrator did not correctly interpret a law, regulation, or precedent.\n(3) Upon consideration of the information submitted by the petitioner, the Administrator will notify the petitioner and the person who submitted the declaration of compliance (if different) of the decision on whether to reinstate the Administrator's acceptance of the declaration of compliance.\n(c) Inapplicability of part 13, subpart D, of this chapter. Part 13, subpart D, of this chapter does not apply to the procedures of paragraphs (a) and (b) of this section."
+  },
+  {
+   "part": "89",
+   "section": "89.545",
+   "heading": "89.545 Record retention.",
+   "subpart": "Subpart F— Remote Identification Design and Production",
+   "text": "A person who submits a declaration of compliance under this subpart that is accepted by the Administrator must retain the following information for as long as the standard remote identification unmanned aircraft or remote identification broadcast module listed on that declaration of compliance is produced plus an additional 24 calendar months, and must make available for inspection by the Administrator the following:\n(a) The means of compliance, all documentation, and substantiating data related to the means of compliance used.\n(b) Records of all test results.\n(c) Any other information necessary to demonstrate compliance with the means of compliance so that the standard remote identification unmanned aircraft or remote identification broadcast module meets the remote identification requirements and the design and production requirements of this part."
+  },
+  {
+   "part": "107",
+   "section": "107.1",
+   "heading": "107.1 Applicability.",
+   "subpart": "Subpart A—General",
+   "text": "(a) Except as provided in paragraph (b) of this section, this part applies to the registration, airman certification, and operation of civil small unmanned aircraft systems within the United States. This part also applies to the eligibility of civil small unmanned aircraft systems to operate over human beings in the United States.\n(b) This part does not apply to the following:\n(1) Air carrier operations;\n(2) Any aircraft subject to the provisions of 49 U.S.C. 44809;\n(3) Any operation that the holder of an exemption under section 333 of Public Law 112-95 or 49 U.S.C. 44807 elects to conduct pursuant to the exemption, unless otherwise specified in the exemption; or\n(4) Any operation that a person elects to conduct under part 91 of this chapter with a small unmanned aircraft system that has been issued an airworthiness certificate."
+  },
+  {
+   "part": "107",
+   "section": "107.2",
+   "heading": "107.2 Applicability of certification procedures for products and articles.",
+   "subpart": "Subpart A—General",
+   "text": "The provisions of part 21 of this chapter do not apply to small unmanned aircraft systems operated under this part unless the small unmanned aircraft system will operate over human beings in accordance with § 107.140."
+  },
+  {
+   "part": "107",
+   "section": "107.3",
+   "heading": "107.3 Definitions.",
+   "subpart": "Subpart A—General",
+   "text": "The following definitions apply to this part. If there is a conflict between the definitions of this part and definitions specified in § 1.1 of this chapter, the definitions in this part control for purposes of this part:\nControl station means an interface used by the remote pilot to control the flight path of the small unmanned aircraft.\nCorrective lenses means spectacles or contact lenses.\nDeclaration of compliance means a record submitted to the FAA that certifies the small unmanned aircraft conforms to the Category 2 or Category 3 requirements under subpart D of this part.\nSmall unmanned aircraft means an unmanned aircraft weighing less than 55 pounds on takeoff, including everything that is on board or otherwise attached to the aircraft.\nSmall unmanned aircraft system (small UAS) means a small unmanned aircraft and its associated elements (including communication links and the components that control the small unmanned aircraft) that are required for the safe and efficient operation of the small unmanned aircraft in the national airspace system.\nUnmanned aircraft means an aircraft operated without the possibility of direct human intervention from within or on the aircraft.\nVisual observer means a person who is designated by the remote pilot in command to assist the remote pilot in command and the person manipulating the flight controls of the small UAS to see and avoid other air traffic or objects aloft or on the ground."
+  },
+  {
+   "part": "107",
+   "section": "107.7",
+   "heading": "107.7 Inspection, testing, and demonstration of compliance.",
+   "subpart": "Subpart A—General",
+   "text": "(a) A remote pilot in command, owner, or person manipulating the flight controls of a small unmanned aircraft system must—\n(1) Have in that person's physical possession and readily accessible the remote pilot certificate with a small UAS rating and identification when exercising the privileges of that remote pilot certificate.\n(2) Present his or her remote pilot certificate with a small UAS rating and identification that contains the information listed at § 107.67(b)(1) through (3) for inspection upon a request from—\n(i) The Administrator;\n(ii) An authorized representative of the National Transportation Safety Board;\n(iii) Any Federal, State, or local law enforcement officer; or\n(iv) An authorized representative of the Transportation Security Administration.\n(3) Make available, upon request, to the Administrator any document, record, or report required to be kept under the regulations of this chapter.\n(b) The remote pilot in command, visual observer, owner, operator, or person manipulating the flight controls of a small unmanned aircraft system must, upon request, allow the Administrator to make any test or inspection of the small unmanned aircraft system, the remote pilot in command, the person manipulating the flight controls of a small unmanned aircraft system, and, if applicable, the visual observer to determine compliance with this part.\n(c) Any person holding an FAA-accepted declaration of compliance under subpart D of this part must, upon request, make available to the Administrator:\n(1) The declaration of compliance required under subpart D of this part; and\n(2) Any other document, record, or report required to be kept under the regulations of this chapter.\n(d) Any person holding an FAA-accepted declaration of compliance under subpart D of this part must, upon request, allow the Administrator to inspect its facilities, technical data, and any manufactured small UAS and witness any tests necessary to determine compliance with that subpart."
+  },
+  {
+   "part": "107",
+   "section": "107.9",
+   "heading": "107.9 Safety event reporting.",
+   "subpart": "Subpart A—General",
+   "text": "No later than 10 calendar days after an operation that meets the criteria of either paragraph (a) or (b) of this section, a remote pilot in command must report to the FAA, in a manner acceptable to the Administrator, any operation of the small unmanned aircraft involving at least:\n(a) Serious injury to any person or any loss of consciousness; or\n(b) Damage to any property, other than the small unmanned aircraft, unless one of the following conditions is satisfied:\n(1) The cost of repair (including materials and labor) does not exceed $500; or\n(2) The fair market value of the property does not exceed $500 in the event of total loss."
+  },
+  {
+   "part": "107",
+   "section": "107.11",
+   "heading": "107.11 Applicability.",
+   "subpart": "Subpart B—Operating Rules",
+   "text": "This subpart applies to the operation of all civil small unmanned aircraft systems subject to this part."
+  },
+  {
+   "part": "107",
+   "section": "107.12",
+   "heading": "107.12 Requirement for a remote pilot certificate with a small UAS rating.",
+   "subpart": "Subpart B—Operating Rules",
+   "text": "(a) Except as provided in paragraph (c) of this section, no person may manipulate the flight controls of a small unmanned aircraft system unless:\n(1) That person has a remote pilot certificate with a small UAS rating issued pursuant to subpart C of this part and satisfies the requirements of § 107.65; or\n(2) That person is under the direct supervision of a remote pilot in command and the remote pilot in command has the ability to immediately take direct control of the flight of the small unmanned aircraft.\n(b) Except as provided in paragraph (c) of this section, no person may act as a remote pilot in command unless that person has a remote pilot certificate with a small UAS rating issued pursuant to Subpart C of this part and satisfies the requirements of § 107.65.\n(c) The Administrator may, consistent with international standards, authorize an airman to operate a civil foreign-registered small unmanned aircraft without an FAA-issued remote pilot certificate with a small UAS rating."
+  },
+  {
+   "part": "107",
+   "section": "107.13",
+   "heading": "107.13 Registration.",
+   "subpart": "Subpart B—Operating Rules",
+   "text": "A person operating a civil small unmanned aircraft system for purposes of flight must comply with the provisions of § 91.203(a)(2) of this chapter."
+  },
+  {
+   "part": "107",
+   "section": "107.15",
+   "heading": "107.15 Condition for safe operation.",
+   "subpart": "Subpart B—Operating Rules",
+   "text": "(a) No person may operate a civil small unmanned aircraft system unless it is in a condition for safe operation. Prior to each flight, the remote pilot in command must check the small unmanned aircraft system to determine whether it is in a condition for safe operation.\n(b) No person may continue flight of the small unmanned aircraft when he or she knows or has reason to know that the small unmanned aircraft system is no longer in a condition for safe operation."
+  },
+  {
+   "part": "107",
+   "section": "107.17",
+   "heading": "107.17 Medical condition.",
+   "subpart": "Subpart B—Operating Rules",
+   "text": "No person may manipulate the flight controls of a small unmanned aircraft system or act as a remote pilot in command, visual observer, or direct participant in the operation of the small unmanned aircraft if he or she knows or has reason to know that he or she has a physical or mental condition that would interfere with the safe operation of the small unmanned aircraft system."
+  },
+  {
+   "part": "107",
+   "section": "107.19",
+   "heading": "107.19 Remote pilot in command.",
+   "subpart": "Subpart B—Operating Rules",
+   "text": "(a) A remote pilot in command must be designated before or during the flight of the small unmanned aircraft.\n(b) The remote pilot in command is directly responsible for and is the final authority as to the operation of the small unmanned aircraft system.\n(c) The remote pilot in command must ensure that the small unmanned aircraft will pose no undue hazard to other people, other aircraft, or other property in the event of a loss of control of the small unmanned aircraft for any reason.\n(d) The remote pilot in command must ensure that the small UAS operation complies with all applicable regulations of this chapter.\n(e) The remote pilot in command must have the ability to direct the small unmanned aircraft to ensure compliance with the applicable provisions of this chapter."
+  },
+  {
+   "part": "107",
+   "section": "107.21",
+   "heading": "107.21 In-flight emergency.",
+   "subpart": "Subpart B—Operating Rules",
+   "text": "(a) In an in-flight emergency requiring immediate action, the remote pilot in command may deviate from any rule of this part to the extent necessary to meet that emergency.\n(b) Each remote pilot in command who deviates from a rule under paragraph (a) of this section must, upon request of the Administrator, send a written report of that deviation to the Administrator."
+  },
+  {
+   "part": "107",
+   "section": "107.23",
+   "heading": "107.23 Hazardous operation.",
+   "subpart": "Subpart B—Operating Rules",
+   "text": "No person may:\n(a) Operate a small unmanned aircraft system in a careless or reckless manner so as to endanger the life or property of another; or\n(b) Allow an object to be dropped from a small unmanned aircraft in a manner that creates an undue hazard to persons or property."
+  },
+  {
+   "part": "107",
+   "section": "107.25",
+   "heading": "107.25 Operation from a moving vehicle or aircraft.",
+   "subpart": "Subpart B—Operating Rules",
+   "text": "No person may operate a small unmanned aircraft system—\n(a) From a moving aircraft; or\n(b) From a moving land or water-borne vehicle unless the small unmanned aircraft is flown over a sparsely populated area and is not transporting another person's property for compensation or hire."
+  },
+  {
+   "part": "107",
+   "section": "107.27",
+   "heading": "107.27 Alcohol or drugs.",
+   "subpart": "Subpart B—Operating Rules",
+   "text": "A person manipulating the flight controls of a small unmanned aircraft system or acting as a remote pilot in command or visual observer must comply with the provisions of §§ 91.17 and 91.19 of this chapter."
+  },
+  {
+   "part": "107",
+   "section": "107.29",
+   "heading": "107.29 Operation at night.",
+   "subpart": "Subpart B—Operating Rules",
+   "text": "(a) Except as provided in paragraph (d) of this section, no person may operate a small unmanned aircraft system at night unless—\n(1) The remote pilot in command of the small unmanned aircraft has completed an initial knowledge test or training, as applicable, under § 107.65 after April 6, 2021; and\n(2) The small unmanned aircraft has lighted anti-collision lighting visible for at least 3 statute miles that has a flash rate sufficient to avoid a collision. The remote pilot in command may reduce the intensity of, but may not extinguish, the anti-collision lighting if he or she determines that, because of operating conditions, it would be in the interest of safety to do so.\n(b) No person may operate a small unmanned aircraft system during periods of civil twilight unless the small unmanned aircraft has lighted anti-collision lighting visible for at least 3 statute miles that has a flash rate sufficient to avoid a collision. The remote pilot in command may reduce the intensity of, but may not extinguish, the anti-collision lighting if he or she determines that, because of operating conditions, it would be in the interest of safety to do so.\n(c) For purposes of paragraph (b) of this section, civil twilight refers to the following:\n(1) Except for Alaska, a period of time that begins 30 minutes before official sunrise and ends at official sunrise;\n(2) Except for Alaska, a period of time that begins at official sunset and ends 30 minutes after official sunset; and\n(3) In Alaska, the period of civil twilight as defined in the Air Almanac.\n(d) After May 17, 2021, no person may operate a small unmanned aircraft system at night in accordance with a certificate of waiver issued prior to April 21, 2021 under § 107.200. The certificates of waiver issued prior to March 16, 2021 under § 107.200 that authorize deviation from § 107.29 terminate on May 17, 2021."
+  },
+  {
+   "part": "107",
+   "section": "107.31",
+   "heading": "107.31 Visual line of sight aircraft operation.",
+   "subpart": "Subpart B—Operating Rules",
+   "text": "(a) With vision that is unaided by any device other than corrective lenses, the remote pilot in command, the visual observer (if one is used), and the person manipulating the flight control of the small unmanned aircraft system must be able to see the unmanned aircraft throughout the entire flight in order to:\n(1) Know the unmanned aircraft's location;\n(2) Determine the unmanned aircraft's attitude, altitude, and direction of flight;\n(3) Observe the airspace for other air traffic or hazards; and\n(4) Determine that the unmanned aircraft does not endanger the life or property of another.\n(b) Throughout the entire flight of the small unmanned aircraft, the ability described in paragraph (a) of this section must be exercised by either:\n(1) The remote pilot in command and the person manipulating the flight controls of the small unmanned aircraft system; or\n(2) A visual observer."
+  },
+  {
+   "part": "107",
+   "section": "107.33",
+   "heading": "107.33 Visual observer.",
+   "subpart": "Subpart B—Operating Rules",
+   "text": "If a visual observer is used during the aircraft operation, all of the following requirements must be met:\n(a) The remote pilot in command, the person manipulating the flight controls of the small unmanned aircraft system, and the visual observer must maintain effective communication with each other at all times.\n(b) The remote pilot in command must ensure that the visual observer is able to see the unmanned aircraft in the manner specified in § 107.31.\n(c) The remote pilot in command, the person manipulating the flight controls of the small unmanned aircraft system, and the visual observer must coordinate to do the following:\n(1) Scan the airspace where the small unmanned aircraft is operating for any potential collision hazard; and\n(2) Maintain awareness of the position of the small unmanned aircraft through direct visual observation."
+  },
+  {
+   "part": "107",
+   "section": "107.35",
+   "heading": "107.35 Operation of multiple small unmanned aircraft.",
+   "subpart": "Subpart B—Operating Rules",
+   "text": "A person may not manipulate flight controls or act as a remote pilot in command or visual observer in the operation of more than one unmanned aircraft at the same time."
+  },
+  {
+   "part": "107",
+   "section": "107.36",
+   "heading": "107.36 Carriage of hazardous material.",
+   "subpart": "Subpart B—Operating Rules",
+   "text": "A small unmanned aircraft may not carry hazardous material. For purposes of this section, the term hazardous material is defined in 49 CFR 171.8."
+  },
+  {
+   "part": "107",
+   "section": "107.37",
+   "heading": "107.37 Operation near aircraft; right-of-way rules.",
+   "subpart": "Subpart B—Operating Rules",
+   "text": "(a) Each small unmanned aircraft must yield the right of way to all aircraft, airborne vehicles, and launch and reentry vehicles. Yielding the right of way means that the small unmanned aircraft must give way to the aircraft or vehicle and may not pass over, under, or ahead of it unless well clear.\n(b) No person may operate a small unmanned aircraft so close to another aircraft as to create a collision hazard."
+  },
+  {
+   "part": "107",
+   "section": "107.39",
+   "heading": "107.39 Operation over human beings.",
+   "subpart": "Subpart B—Operating Rules",
+   "text": "No person may operate a small unmanned aircraft over a human being unless—\n(a) That human being is directly participating in the operation of the small unmanned aircraft;\n(b) That human being is located under a covered structure or inside a stationary vehicle that can provide reasonable protection from a falling small unmanned aircraft; or\n(c) The operation meets the requirements of at least one of the operational categories specified in subpart D of this part."
+  },
+  {
+   "part": "107",
+   "section": "107.41",
+   "heading": "107.41 Operation in certain airspace.",
+   "subpart": "Subpart B—Operating Rules",
+   "text": "No person may operate a small unmanned aircraft in Class B, Class C, or Class D airspace or within the lateral boundaries of the surface area of Class E airspace designated for an airport unless that person has prior authorization from Air Traffic Control (ATC)."
+  },
+  {
+   "part": "107",
+   "section": "107.43",
+   "heading": "107.43 Operation in the vicinity of airports.",
+   "subpart": "Subpart B—Operating Rules",
+   "text": "No person may operate a small unmanned aircraft in a manner that interferes with operations and traffic patterns at any airport, heliport, or seaplane base."
+  },
+  {
+   "part": "107",
+   "section": "107.45",
+   "heading": "107.45 Operation in prohibited or restricted areas.",
+   "subpart": "Subpart B—Operating Rules",
+   "text": "No person may operate a small unmanned aircraft in prohibited or restricted areas unless that person has permission from the using or controlling agency, as appropriate."
+  },
+  {
+   "part": "107",
+   "section": "107.47",
+   "heading": "107.47 Flight restrictions in the proximity of certain areas designated by notice to airmen.",
+   "subpart": "Subpart B—Operating Rules",
+   "text": "A person acting as a remote pilot in command must comply with the provisions of §§ 91.137 through 91.145 and 99.7 of this chapter."
+  },
+  {
+   "part": "107",
+   "section": "107.49",
+   "heading": "107.49 Preflight familiarization, inspection, and actions for aircraft operation.",
+   "subpart": "Subpart B—Operating Rules",
+   "text": "Prior to flight, the remote pilot in command must:\n(a) Assess the operating environment, considering risks to persons and property in the immediate vicinity both on the surface and in the air. This assessment must include:\n(1) Local weather conditions;\n(2) Local airspace and any flight restrictions;\n(3) The location of persons and property on the surface; and\n(4) Other ground hazards.\n(b) Ensure that all persons directly participating in the small unmanned aircraft operation are informed about the operating conditions, emergency procedures, contingency procedures, roles and responsibilities, and potential hazards;\n(c) Ensure that all control links between ground control station and the small unmanned aircraft are working properly;\n(d) If the small unmanned aircraft is powered, ensure that there is enough available power for the small unmanned aircraft system to operate for the intended operational time;\n(e) Ensure that any object attached or carried by the small unmanned aircraft is secure and does not adversely affect the flight characteristics or controllability of the aircraft; and\n(f) If the operation will be conducted over human beings under subpart D of this part, ensure that the aircraft meets the requirements of § 107.110, § 107.120(a), § 107.130(a), or § 107.140, as applicable."
+  },
+  {
+   "part": "107",
+   "section": "107.51",
+   "heading": "107.51 Operating limitations for small unmanned aircraft.",
+   "subpart": "Subpart B—Operating Rules",
+   "text": "A remote pilot in command and the person manipulating the flight controls of the small unmanned aircraft system must comply with all of the following operating limitations when operating a small unmanned aircraft system:\n(a) The groundspeed of the small unmanned aircraft may not exceed 87 knots (100 miles per hour).\n(b) The altitude of the small unmanned aircraft cannot be higher than 400 feet above ground level, unless the small unmanned aircraft:\n(1) Is flown within a 400-foot radius of a structure; and\n(2) Does not fly higher than 400 feet above the structure's immediate uppermost limit.\n(c) The minimum flight visibility, as observed from the location of the control station must be no less than 3 statute miles. For purposes of this section, flight visibility means the average slant distance from the control station at which prominent unlighted objects may be seen and identified by day and prominent lighted objects may be seen and identified by night.\n(d) The minimum distance of the small unmanned aircraft from clouds must be no less than:\n(1) 500 feet below the cloud; and\n(2) 2,000 feet horizontally from the cloud."
+  },
+  {
+   "part": "107",
+   "section": "107.52",
+   "heading": "107.52 ATC transponder equipment prohibition.",
+   "subpart": "Subpart C—Remote Pilot Certification",
+   "text": "Unless otherwise authorized by the Administrator, no person may operate a small unmanned aircraft system under this part with a transponder on."
+  },
+  {
+   "part": "107",
+   "section": "107.53",
+   "heading": "107.53 Automatic Dependent Surveillance-Broadcast (ADS-B) Out prohibition.",
+   "subpart": "Subpart C—Remote Pilot Certification",
+   "text": "Unless otherwise authorized by the Administrator, no person may operate a small unmanned aircraft system under this part with ADS-B Out equipment in transmit mode."
+  },
+  {
+   "part": "107",
+   "section": "107.56",
+   "heading": "107.56 Applicability.",
+   "subpart": "Subpart C—Remote Pilot Certification",
+   "text": "This subpart prescribes the requirements for issuing a remote pilot certificate with a small UAS rating."
+  },
+  {
+   "part": "107",
+   "section": "107.57",
+   "heading": "107.57 Offenses involving alcohol or drugs.",
+   "subpart": "Subpart C—Remote Pilot Certification",
+   "text": "(a) A conviction for the violation of any Federal or State statute relating to the growing, processing, manufacture, sale, disposition, possession, transportation, or importation of narcotic drugs, marijuana, or depressant or stimulant drugs or substances is grounds for:\n(1) Denial of an application for a remote pilot certificate with a small UAS rating for a period of up to 1 year after the date of final conviction; or\n(2) Suspension or revocation of a remote pilot certificate with a small UAS rating.\n(b) Committing an act prohibited by § 91.17(a) or § 91.19(a) of this chapter is grounds for:\n(1) Denial of an application for a remote pilot certificate with a small UAS rating for a period of up to 1 year after the date of that act; or\n(2) Suspension or revocation of a remote pilot certificate with a small UAS rating."
+  },
+  {
+   "part": "107",
+   "section": "107.59",
+   "heading": "107.59 Refusal to submit to an alcohol test or to furnish test results.",
+   "subpart": "Subpart C—Remote Pilot Certification",
+   "text": "A refusal to submit to a test to indicate the percentage by weight of alcohol in the blood, when requested by a law enforcement officer in accordance with § 91.17(c) of this chapter, or a refusal to furnish or authorize the release of the test results requested by the Administrator in accordance with § 91.17(c) or (d) of this chapter, is grounds for:\n(a) Denial of an application for a remote pilot certificate with a small UAS rating for a period of up to 1 year after the date of that refusal; or\n(b) Suspension or revocation of a remote pilot certificate with a small UAS rating."
+  },
+  {
+   "part": "107",
+   "section": "107.61",
+   "heading": "107.61 Eligibility.",
+   "subpart": "Subpart C—Remote Pilot Certification",
+   "text": "Subject to the provisions of §§ 107.57 and 107.59, in order to be eligible for a remote pilot certificate with a small UAS rating under this subpart, a person must:\n(a) Be at least 16 years of age;\n(b) Be able to read, speak, write, and understand the English language. If the applicant is unable to meet one of these requirements due to medical reasons, the FAA may place such operating limitations on that applicant's certificate as are necessary for the safe operation of the small unmanned aircraft;\n(c) Not know or have reason to know that he or she has a physical or mental condition that would interfere with the safe operation of a small unmanned aircraft system; and\n(d) Demonstrate aeronautical knowledge by satisfying one of the following conditions, in a manner acceptable to the Administrator:\n(1) Pass an initial aeronautical knowledge test covering the areas of knowledge specified in § 107.73; or\n(2) If a person holds a pilot certificate (other than a student pilot certificate) issued under part 61 of this chapter and meets the flight review requirements specified in § 61.56, complete training covering the areas of knowledge specified in § 107.74."
+  },
+  {
+   "part": "107",
+   "section": "107.63",
+   "heading": "107.63 Issuance of a remote pilot certificate with a small UAS rating.",
+   "subpart": "Subpart C—Remote Pilot Certification",
+   "text": "An applicant for a remote pilot certificate with a small UAS rating under this subpart must make the application in a form and manner acceptable to the Administrator.\n(a) The application must include either:\n(1) Evidence showing that the applicant passed an initial aeronautical knowledge test. If applying using a paper application, this evidence must be an airman knowledge test report showing passage of the knowledge test; or\n(2) If a person holds a pilot certificate (other than a student pilot certificate) issued under part 61 of this chapter and meets the flight review requirements specified in § 61.56, a certificate of completion of an initial training course under this part that covers the areas of knowledge specified in § 107.74.\n(b) If the application is being made pursuant to paragraph (a)(2) of this section:\n(1) The application must be submitted to the responsible Flight Standards office, a designated pilot examiner, an airman certification representative for a pilot school, a certificated flight instructor, or other person authorized by the Administrator;\n(2) The person accepting the application submission must verify the identity of the applicant in a manner acceptable to the Administrator; and\n(3) The person making the application must, by logbook endorsement or other manner acceptable to the Administrator, show the applicant meets the flight review requirements specified in § 61.56 of this chapter."
+  },
+  {
+   "part": "107",
+   "section": "107.64",
+   "heading": "107.64 Temporary certificate.",
+   "subpart": "Subpart C—Remote Pilot Certification",
+   "text": "(a) A temporary remote pilot certificate with a small UAS rating is issued for up to 120 calendar days, at which time a permanent certificate will be issued to a person whom the Administrator finds qualified under this part.\n(b) A temporary remote pilot certificate with a small UAS rating expires:\n(1) On the expiration date shown on the certificate;\n(2) Upon receipt of the permanent certificate; or\n(3) Upon receipt of a notice that the certificate sought is denied or revoked."
+  },
+  {
+   "part": "107",
+   "section": "107.65",
+   "heading": "107.65 Aeronautical knowledge recency.",
+   "subpart": "Subpart C—Remote Pilot Certification",
+   "text": "A person may not exercise the privileges of a remote pilot in command with small UAS rating unless that person has accomplished one of the following in a manner acceptable to the Administrator within the previous 24 calendar months:\n(a) Passed an initial aeronautical knowledge test covering the areas of knowledge specified in § 107.73;\n(b) Completed recurrent training covering the areas of knowledge specified in § 107.73; or\n(c) If a person holds a pilot certificate (other than a student pilot certificate) issued under part 61 of this chapter and meets the flight review requirements specified in § 61.56, completed training covering the areas of knowledge specified in § 107.74.\n(d) A person who has passed a recurrent aeronautical knowledge test in a manner acceptable to the Administrator or who has satisfied the training requirement of paragraph (c) of this section prior to April 6, 2021 within the previous 24 calendar months is considered to be in compliance with the requirement of paragraph (b) or (c) of this section, as applicable."
+  },
+  {
+   "part": "107",
+   "section": "107.67",
+   "heading": "107.67 Knowledge tests: General procedures and passing grades.",
+   "subpart": "Subpart C—Remote Pilot Certification",
+   "text": "(a) Knowledge tests prescribed by or under this part are given by persons and in the manner designated by the Administrator.\n(b) An applicant for a knowledge test must have proper identification at the time of application that contains the applicant's:\n(1) Photograph;\n(2) Signature;\n(3) Date of birth, which shows the applicant meets or will meet the age requirements of this part for the certificate and rating sought before the expiration date of the airman knowledge test report; and\n(4) Permanent mailing address. If the applicant's permanent mailing address is a post office box number, then the applicant must also provide a current residential address.\n(c) The minimum passing grade for the knowledge test will be specified by the Administrator."
+  },
+  {
+   "part": "107",
+   "section": "107.69",
+   "heading": "107.69 Knowledge tests: Cheating or other unauthorized conduct.",
+   "subpart": "Subpart C—Remote Pilot Certification",
+   "text": "(a) An applicant for a knowledge test may not:\n(1) Copy or intentionally remove any knowledge test;\n(2) Give to another applicant or receive from another applicant any part or copy of a knowledge test;\n(3) Give or receive assistance on a knowledge test during the period that test is being given;\n(4) Take any part of a knowledge test on behalf of another person;\n(5) Be represented by, or represent, another person for a knowledge test;\n(6) Use any material or aid during the period that the test is being given, unless specifically authorized to do so by the Administrator; and\n(7) Intentionally cause, assist, or participate in any act prohibited by this paragraph.\n(b) An applicant who the Administrator finds has committed an act prohibited by paragraph (a) of this section is prohibited, for 1 year after the date of committing that act, from:\n(1) Applying for any certificate, rating, or authorization issued under this chapter; and\n(2) Applying for and taking any test under this chapter.\n(c) Any certificate or rating held by an applicant may be suspended or revoked if the Administrator finds that person has committed an act prohibited by paragraph (a) of this section."
+  },
+  {
+   "part": "107",
+   "section": "107.71",
+   "heading": "107.71 Retesting after failure.",
+   "subpart": "Subpart C—Remote Pilot Certification",
+   "text": "An applicant for a knowledge test who fails that test may not reapply for the test for 14 calendar days after failing the test."
+  },
+  {
+   "part": "107",
+   "section": "107.73",
+   "heading": "107.73 Knowledge and training.",
+   "subpart": "Subpart C—Remote Pilot Certification",
+   "text": "An initial aeronautical knowledge test and recurrent training covers the following areas of knowledge:\n(a) Applicable regulations relating to small unmanned aircraft system rating privileges, limitations, and flight operation;\n(b) Airspace classification, operating requirements, and flight restrictions affecting small unmanned aircraft operation;\n(c) Aviation weather sources and effects of weather on small unmanned aircraft performance;\n(d) Small unmanned aircraft loading;\n(e) Emergency procedures;\n(f) Crew resource management;\n(g) Radio communication procedures;\n(h) Determining the performance of the small unmanned aircraft;\n(i) Physiological effects of drugs and alcohol;\n(j) Aeronautical decision-making and judgment;\n(k) Airport operations;\n(l) Maintenance and preflight inspection procedures; and\n(m) Operation at night."
+  },
+  {
+   "part": "107",
+   "section": "107.74",
+   "heading": "107.74 Small unmanned aircraft system training.",
+   "subpart": "Subpart C—Remote Pilot Certification",
+   "text": "Training for pilots who hold a pilot certificate (other than a student pilot certificate) issued under part 61 of this chapter and meet the flight review requirements specified in § 61.56 covers the following areas of knowledge:\n(a) Applicable regulations relating to small unmanned aircraft system rating privileges, limitations, and flight operation;\n(b) Effects of weather on small unmanned aircraft performance;\n(c) Small unmanned aircraft loading;\n(d) Emergency procedures;\n(e) Crew resource management;\n(f) Determining the performance of the small unmanned aircraft;\n(g) Maintenance and preflight inspection procedures; and\n(h) Operation at night."
+  },
+  {
+   "part": "107",
+   "section": "107.77",
+   "heading": "107.77 Change of name or address.",
+   "subpart": "Subpart C—Remote Pilot Certification",
+   "text": "(a) Change of name. An application to change the name on a certificate issued under this subpart must be accompanied by the applicant's:\n(1) Remote pilot certificate with small UAS rating; and\n(2) A copy of the marriage license, court order, or other document verifying the name change.\n(b) The documents in paragraph (a) of this section will be returned to the applicant after inspection.\n(c) Change of address. The holder of a remote pilot certificate with small UAS rating issued under this subpart who has made a change in permanent mailing address may not, after 30 days from that date, exercise the privileges of the certificate unless the holder has notified the FAA of the change in address using one of the following methods:\n(1) By letter to the FAA Airman Certification Branch, P.O. Box 25082, Oklahoma City, OK 73125 providing the new permanent mailing address, or if the permanent mailing address includes a post office box number, then the holder's current residential address; or\n(2) By using the FAA Web site portal at www.faa.gov providing the new permanent mailing address, or if the permanent mailing address includes a post office box number, then the holder's current residential address."
+  },
+  {
+   "part": "107",
+   "section": "107.79",
+   "heading": "107.79 Voluntary surrender of certificate.",
+   "subpart": "Subpart C—Remote Pilot Certification",
+   "text": "(a) The holder of a certificate issued under this subpart may voluntarily surrender it for cancellation.\n(b) Any request made under paragraph (a) of this section must include the following signed statement or its equivalent: “I voluntarily surrender my remote pilot certificate with a small UAS rating for cancellation. This request is made for my own reasons, with full knowledge that my certificate will not be reissued to me unless I again complete the requirements specified in §§ 107.61 and 107.63.”"
+  },
+  {
+   "part": "107",
+   "section": "107.100",
+   "heading": "107.100 Applicability.",
+   "subpart": "Subpart D—Operations Over Human Beings",
+   "text": "This subpart prescribes the eligibility and operating requirements for civil small unmanned aircraft to operate over human beings or over moving vehicles in the United States, in addition to those operations permitted by § 107.39(a) and (b)."
+  },
+  {
+   "part": "107",
+   "section": "107.105",
+   "heading": "107.105 Limitations on operations over human beings.",
+   "subpart": "Subpart D—Operations Over Human Beings",
+   "text": "Except as provided in §§ 107.39(a) and (b) and 107.145, a remote pilot in command may conduct operations over human beings only in accordance with the following, as applicable: § 107.110 for Category 1 operations; §§ 107.115 and 107.120 for Category 2 operations; §§ 107.125 and 107.130 for Category 3 operations; or § 107.140 for Category 4 operations."
+  },
+  {
+   "part": "107",
+   "section": "107.110",
+   "heading": "107.110 Category 1 operations.",
+   "subpart": "Subpart D—Operations Over Human Beings",
+   "text": "To conduct Category 1 operations—\n(a) A remote pilot in command must use a small unmanned aircraft that—\n(1) Weighs 0.55 pounds or less on takeoff and throughout the duration of each operation under Category 1, including everything that is on board or otherwise attached to the aircraft; and\n(2) Does not contain any exposed rotating parts that would lacerate human skin upon impact with a human being.\n(b) No remote pilot in command may operate a small unmanned aircraft in sustained flight over open-air assemblies of human beings unless the operation meets the requirements of either § 89.110 or § 89.115(a) of this chapter."
+  },
+  {
+   "part": "107",
+   "section": "107.115",
+   "heading": "107.115 Category 2 operations: Operating requirements.",
+   "subpart": "Subpart D—Operations Over Human Beings",
+   "text": "To conduct Category 2 operations—\n(a) A remote pilot in command must use a small unmanned aircraft that—\n(1) Is eligible for Category 2 operations pursuant to § 107.120(a);\n(2) Is listed on an FAA-accepted declaration of compliance as eligible for Category 2 operations in accordance with § 107.160; and\n(3) Is labeled as eligible to conduct Category 2 operations in accordance with § 107.120(b)(1).\n(b) No remote pilot in command may operate a small unmanned aircraft in sustained flight over open-air assemblies of human beings unless the operation meets the requirements of either § 89.110 or § 89.115(a) of this chapter."
+  },
+  {
+   "part": "107",
+   "section": "107.120",
+   "heading": "107.120 Category 2 operations: Eligibility of small unmanned aircraft and other applicant requirements.",
+   "subpart": "Subpart D—Operations Over Human Beings",
+   "text": "(a) To be eligible for use in Category 2 operations, the small unmanned aircraft must be designed, produced, or modified such that it—\n(1) Will not cause injury to a human being that is equivalent to or greater than the severity of injury caused by a transfer of 11 foot-pounds of kinetic energy upon impact from a rigid object;\n(2) Does not contain any exposed rotating parts that would lacerate human skin upon impact with a human being; and\n(3) Does not contain any safety defects.\n(b) The applicant for a declaration of compliance for a small unmanned aircraft that is eligible for use in Category 2 operations in accordance with paragraph (a) of this section, must meet all of the following requirements for the applicant's unmanned aircraft to be used in Category 2 operations:\n(1) Display a label on the small unmanned aircraft indicating eligibility to conduct Category 2 operations. The label must be in English and be legible, prominent, and permanently affixed to the small unmanned aircraft.\n(2) Have remote pilot operating instructions that apply to the operation of the small unmanned aircraft system. The applicant for a declaration of compliance must make available these instructions upon sale or transfer of the aircraft or use of the aircraft by someone other than the applicant who submitted a declaration of compliance pursuant to § 107.160. Such instructions must address, at a minimum—\n(i) A system description that includes the required small unmanned aircraft system components, any system limitations, and the declared category or categories of operation;\n(ii) Modifications that will not change the ability of the small unmanned aircraft system to meet the requirements for the category or categories of operation the small unmanned aircraft system is eligible to conduct; and\n(iii) Instructions for how to verify and change the mode or configuration of the small unmanned aircraft system, if they are variable.\n(3) Maintain a product support and notification process. The applicant for a declaration of compliance must maintain product support and notification procedures to notify the public and the FAA of—\n(i) Any defect or condition that causes the small unmanned aircraft to no longer meet the requirements of this subpart; and\n(ii) Any identified safety defect that causes the small unmanned aircraft to exceed a low probability of casualty."
+  },
+  {
+   "part": "107",
+   "section": "107.125",
+   "heading": "107.125 Category 3 operations: Operating requirements.",
+   "subpart": "Subpart D—Operations Over Human Beings",
+   "text": "To conduct Category 3 operations, a remote pilot in command—\n(a) Must use a small unmanned aircraft that—\n(1) Is eligible for Category 3 operations pursuant to § 107.130(a);\n(2) Is listed on an FAA-accepted declaration of compliance as eligible for Category 3 operations in accordance with § 107.160; and\n(3) Is labeled as eligible for Category 3 operations in accordance with § 107.130(b)(1);\n(b) Must not operate the small unmanned aircraft over open-air assemblies of human beings; and\n(c) May only operate the small unmanned aircraft above any human being if operation meets one of the following conditions:\n(1) The operation is within or over a closed- or restricted-access site and all human beings located within the closed- or restricted-access site must be on notice that a small unmanned aircraft may fly over them; or\n(2) The small unmanned aircraft does not maintain sustained flight over any human being unless that human being is—\n(i) Directly participating in the operation of the small unmanned aircraft; or\n(ii) Located under a covered structure or inside a stationary vehicle that can provide reasonable protection from a falling small unmanned aircraft."
+  },
+  {
+   "part": "107",
+   "section": "107.130",
+   "heading": "107.130 Category 3 operations: Eligibility of small unmanned aircraft and other applicant requirements.",
+   "subpart": "Subpart D—Operations Over Human Beings",
+   "text": "(a) To be eligible for use in Category 3 operations, the small unmanned aircraft must be designed, produced, or modified such that it—\n(1) Will not cause injury to a human being that is equivalent to or greater than the severity of the injury caused by a transfer of 25 foot-pounds of kinetic energy upon impact from a rigid object;\n(2) Does not contain any exposed rotating parts that would lacerate human skin upon impact with a human being; and\n(3) Does not contain any safety defects.\n(b) The applicant for a declaration of compliance for a small unmanned aircraft that is eligible for use in Category 3 operations in accordance with paragraph (a) of this section, must meet all of the following requirements for the applicant's small unmanned aircraft to be used in Category 3 operations:\n(1) Display a label on the small unmanned aircraft indicating eligibility to conduct Category 3 operations. The label must be in English and be legible, prominent, and permanently affixed to the small unmanned aircraft.\n(2) Have remote pilot operating instructions that apply to the operation of the small unmanned aircraft system. The applicant for a declaration of compliance must make available these instructions upon sale or transfer of the aircraft or use of the aircraft by someone other than the applicant who submitted a declaration of compliance pursuant to § 107.160. Such instructions must address, at a minimum—\n(i) A system description that includes the required small unmanned aircraft system components, any system limitations, and the declared category or categories of operation;\n(ii) Modifications that will not change the ability of the small unmanned aircraft system to meet the requirements for the category or categories of operation the small unmanned aircraft system is eligible to conduct; and\n(iii) Instructions for how to verify and change the mode or configuration of the small unmanned aircraft system, if they are variable.\n(3) Maintain a product support and notification process. The applicant for a declaration of compliance must maintain product support and notification procedures to notify the public and the FAA of—\n(i) Any defect or condition that causes the small unmanned aircraft to no longer meet the requirements of this subpart; and\n(ii) Any identified safety defect that causes the small unmanned aircraft to exceed a low probability of fatality."
+  },
+  {
+   "part": "107",
+   "section": "107.135",
+   "heading": "107.135 Labeling by remote pilot in command for Category 2 and 3 operations.",
+   "subpart": "Subpart D—Operations Over Human Beings",
+   "text": "If a Category 2 or Category 3 label affixed to a small unmanned aircraft is damaged, destroyed, or missing, a remote pilot in command must label the aircraft in English such that the label is legible, prominent, and will remain on the small unmanned aircraft for the duration of the operation before conducting operations over human beings. The label must correctly identify the category or categories of operation over human beings that the small unmanned aircraft is qualified to conduct in accordance with this subpart."
+  },
+  {
+   "part": "107",
+   "section": "107.140",
+   "heading": "107.140 Category 4 operations.",
+   "subpart": "Subpart D—Operations Over Human Beings",
+   "text": "(a) Remote pilot in command requirements. To conduct Category 4 operations—\n(1) A remote pilot in command—\n(i) Must use a small unmanned aircraft that is eligible for Category 4 operations pursuant to paragraph (b) of this section; and\n(ii) Must operate the small unmanned aircraft in accordance with all operating limitations that apply to the small unmanned aircraft, as specified by the Administrator.\n(2) No remote pilot in command may operate a small unmanned aircraft in sustained flight over open-air assemblies of human beings unless the operation meets the requirements of either § 89.110 or § 89.115(a) of this chapter.\n(b) Small unmanned aircraft requirements for Category 4. To be eligible to operate over human beings under this section, the small unmanned aircraft must—\n(1) Have an airworthiness certificate issued under part 21 of this chapter.\n(2) Be operated in accordance with the operating limitations specified in the approved Flight Manual or as otherwise specified by the Administrator. The operating limitations must not prohibit operations over human beings.\n(3) Have maintenance, preventive maintenance, alterations, or inspections performed in accordance with paragraph (c)(1) of this section.\n(c) Maintenance requirements for Category 4. The owner must (unless the owner enters into an agreement with an operator to meet the requirements of this paragraph (c), then the operator must) meet the requirements of this paragraph (c):\n(1) Ensure the person performing any maintenance, preventive maintenance, alterations, or inspections:\n(i) Uses the methods, techniques, and practices prescribed in the manufacturer's current maintenance manual or Instructions for Continued Airworthiness that are acceptable to the Administrator, or other methods, techniques, and practices acceptable to the Administrator;\n(ii) Has the knowledge, skill, and appropriate equipment to perform the work;\n(iii) Performs the maintenance, preventive maintenance, or alterations on the small unmanned aircraft in a manner using the methods, techniques, and practices prescribed in the manufacturer's current maintenance manual or Instructions for Continued Airworthiness prepared by its manufacturer, or other methods, techniques, and practices acceptable to the Administrator;\n(iv) Inspects the small unmanned aircraft in accordance with the manufacturer's instructions or other instructions acceptable to the Administrator; and\n(v) Performs the maintenance, preventive maintenance, or alterations using parts of such a quality that the condition of the aircraft will be at least equal to its original or properly altered condition.\n(2) Maintain all records of maintenance, preventive maintenance, and alterations performed on the aircraft and ensure the records are documented in a manner acceptable to the Administrator. The records must contain the description of the work performed, the date the work was completed, and the name of the person who performed the work.\n(3) Maintain all records containing—\n(i) The status of life-limited parts that are installed on, or part of, the small unmanned aircraft;\n(ii) The inspection status of the aircraft; and\n(iii) The status of applicable airworthiness directives including the method of compliance, the airworthiness directive number, and revision date. If the airworthiness directive involves recurring action, the record must contain the time and date of the next required action.\n(4) Retain the records required under paragraphs (c)(2) and (3) of this section, as follows:\n(i) The records documenting maintenance, preventive maintenance, or alterations performed must be retained for 1 year from when the work is completed or until the maintenance is repeated or superseded by other work.\n(ii) The records documenting the status of life-limited parts, compliance with airworthiness directives, and inspection status of the small unmanned aircraft must be retained and transferred with the aircraft upon change in ownership.\n(5) Ensure all records under paragraphs (c)(2) and (3) of this section are available for inspection upon request from the Administrator or any authorized representative of the National Transportation Safety Board (NTSB).\n(d) Compliance with parts 43 and 91 of this chapter. Compliance with part 43 and part 91, subpart E, of this chapter fulfills the requirements in paragraphs (b)(3) and (c) of this section."
+  },
+  {
+   "part": "107",
+   "section": "107.145",
+   "heading": "107.145 Operations over moving vehicles.",
+   "subpart": "Subpart D—Operations Over Human Beings",
+   "text": "No person may operate a small unmanned aircraft over a human being located inside a moving vehicle unless the following conditions are met:\n(a) The operation occurs in accordance with § 107.110 for Category 1 operations; § 107.115 for Category 2 operations; § 107.125 for Category 3 operations; or § 107.140 for Category 4 operations.\n(b) For an operation under Category 1, Category 2, or Category 3, the small unmanned aircraft, throughout the operation—\n(1) Must remain within or over a closed- or restricted-access site, and all human beings located inside a moving vehicle within the closed- or restricted-access site must be on notice that a small unmanned aircraft may fly over them; or\n(2) Must not maintain sustained flight over moving vehicles.\n(c) For a Category 4 operation, the small unmanned aircraft must—\n(1) Have an airworthiness certificate issued under part 21 of this chapter.\n(2) Be operated in accordance with the operating limitations specified in the approved Flight Manual or as otherwise specified by the Administrator. The operating limitations must not prohibit operations over human beings located inside moving vehicles."
+  },
+  {
+   "part": "107",
+   "section": "107.150",
+   "heading": "107.150 Variable mode and variable configuration of small unmanned aircraft systems.",
+   "subpart": "Subpart D—Operations Over Human Beings",
+   "text": "A small unmanned aircraft system may be eligible for one or more categories of operation over human beings under this subpart, as long as a remote pilot in command cannot inadvertently switch between modes or configurations."
+  },
+  {
+   "part": "107",
+   "section": "107.155",
+   "heading": "107.155 Means of compliance.",
+   "subpart": "Subpart D—Operations Over Human Beings",
+   "text": "(a) Establishment of compliance. To meet the requirements of § 107.120(a) for operations in Category 2, or the requirements of § 107.130(a) for operations in Category 3, the means of compliance must consist of test, analysis, or inspection.\n(b) Required information. An applicant requesting FAA acceptance of a means of compliance must submit the following information to the FAA in a manner specified by the Administrator:\n(1) Procedures. Detailed description of the means of compliance, including applicable test, analysis, or inspection procedures to demonstrate how the small unmanned aircraft meets the requirements of § 107.120(a) for operations in Category 2 or the requirements of § 107.130(a) for operations in Category 3. The description should include conditions, environments, and methods, as applicable.\n(2) Compliance explanation. Explanation of how application of the means of compliance fulfills the requirements of § 107.120(a) for operations in Category 2 or the requirements of § 107.130(a) for operations in Category 3.\n(c) FAA acceptance. If the FAA determines the applicant has demonstrated compliance with paragraphs (a) and (b) of this section, it will notify the applicant that it has accepted the means of compliance.\n(d) Rescission. (1) A means of compliance is subject to ongoing review by the Administrator. The Administrator may rescind its acceptance of a means of compliance if the Administrator determines that a means of compliance does not meet any or all of the requirements of this subpart.\n(2) The Administrator will publish a notice of rescission in the Federal Register.\n(e) Inapplicability of part 13, subpart D, of this chapter. Part 13, subpart D, of this chapter does not apply to the procedures of paragraph (a) of this section."
+  },
+  {
+   "part": "107",
+   "section": "107.160",
+   "heading": "107.160 Declaration of compliance.",
+   "subpart": "Subpart D—Operations Over Human Beings",
+   "text": "(a) Required information. In order for an applicant to declare a small unmanned aircraft is compliant with the requirements of this subpart for Category 2 or Category 3 operations, an applicant must submit a declaration of compliance for acceptance by the FAA, in a manner specified by the Administrator, that includes the following information:\n(1) Applicant's name;\n(2) Applicant's physical address;\n(3) Applicant's email address;\n(4) The small unmanned aircraft make and model name, and series, if applicable;\n(5) The small unmanned aircraft serial number or range of serial numbers that are the subject of the declaration of compliance;\n(6) Whether the declaration of compliance is an initial declaration or an amended declaration;\n(7) If the declaration of compliance is an amended declaration, the reason for the re-submittal;\n(8) The accepted means of compliance the applicant used to fulfill requirements of § 107.120(a) or § 107.130(a) or both;\n(9) A declaration that the applicant—\n(i) Has demonstrated that the small unmanned aircraft, or specific configurations of that aircraft, satisfies § 107.120(a) or § 107.130(a) or both, through the accepted means of compliance identified in paragraph (a)(8) of this section;\n(ii) Has verified that the unmanned aircraft does not contain any safety defects;\n(iii) Has satisfied § 107.120(b)(3) or § 107.130(b)(3), or both; and\n(iv) Will, upon request, allow the Administrator to inspect its facilities, technical data, and any manufactured small unmanned aircraft and witness any tests necessary to determine compliance with this subpart; and\n(10) Other information as required by the Administrator.\n(b) FAA acceptance. If the FAA determines the applicant has demonstrated compliance with the requirements of this subpart, it will notify the applicant that it has accepted the declaration of compliance.\n(c) Notification of a safety issue. Prior to initiating rescission proceedings pursuant to paragraphs (d)(1) through (3) of this section, the FAA will notify the applicant if a safety issue has been identified for the declaration of compliance.\n(d) Rescission. (1) No person may operate a small unmanned aircraft identified on a declaration of compliance that the FAA has rescinded pursuant to this subpart while that declaration of compliance is rescinded.\n(2) The FAA may rescind a declaration of compliance if any of the following conditions occur:\n(i) A small unmanned aircraft for which a declaration of compliance was accepted no longer complies with § 107.120(a) or § 107.130(a);\n(ii) The FAA finds a declaration of compliance is in violation of § 107.5(a); or\n(iii) The Administrator determines an emergency exists related to safety in accordance with the authority in 49 U.S.C. 46105.\n(3) If a safety issue identified under paragraph (c) of this section has not been resolved, the FAA may rescind the declaration of compliance as follows:\n(i) The FAA will issue a notice proposing to rescind the declaration of compliance. The notice will set forth the Agency's basis for the proposed rescission and provide the holder of the declaration of compliance with 30 calendar days from the date of issuance of the proposed notice to submit evidentiary information to refute the proposed notice.\n(ii) The holder of the declaration of compliance must submit information demonstrating how the small unmanned aircraft meets the requirements of this subpart within 30 calendar days from the date of issuance of the proposed notice.\n(iii) If the FAA does not receive the information required by paragraph (d)(3)(ii) of this section within 30 calendar days from the date of the issuance of the proposed notice, the FAA will issue a notice rescinding the declaration of compliance.\n(4) If the Administrator determines that an emergency exists in accordance with paragraph (d)(2)(iii) of this section, the FAA will exercise its authority under 49 U.S.C. 46105(c) to issue an order rescinding a declaration of compliance without initiating the process in paragraph (d)(3) of this section.\n(e) Petition to reconsider the rescission of a declaration of compliance. A person subject to an order of rescission under paragraph (d)(3) of this section may petition the FAA to reconsider the rescission of a declaration of compliance by submitting a request to the FAA in a manner specified by the Administrator within 60 days of the date of issuance of the rescission.\n(1) A petition to reconsider the rescission of a declaration of compliance must demonstrate at least one of the following:\n(i) A material fact that was not present in the original response to the notification of the safety issue and an explanation for why it was not present in the original response;\n(ii) The FAA made a material factual error in the decision to rescind the declaration of compliance; or\n(iii) The FAA did not correctly interpret a law, regulation, or precedent.\n(2) Upon consideration of the information submitted under paragraph (e)(1) of this section, the FAA will issue a notice either affirming the rescission or withdrawing the rescission.\n(f) Inapplicability of part 13, subpart D, of this chapter. Part 13, subpart D, of this chapter does not apply to the procedures of paragraphs (d) and (e) of this section."
+  },
+  {
+   "part": "107",
+   "section": "107.165",
+   "heading": "107.165 Record retention.",
+   "subpart": "Subpart D—Operations Over Human Beings",
+   "text": "(a) A person who submits a declaration of compliance under this subpart must retain and make available to the Administrator, upon request, the information described in paragraph (a)(1) of this section for the period of time described in paragraph (a)(2) of this section.\n(1) All supporting information used to demonstrate the small unmanned aircraft meets the requirements of §§ 107.120(a), for operations in Category 2, and 107.130(a), for operations in Category 3.\n(2) The following time periods apply:\n(i) If the person who submits a declaration of compliance produces a small unmanned aircraft, that person must retain the information described in paragraph (a)(1) of this section for two years after the cessation of production of the small unmanned aircraft system for which the person declared compliance.\n(ii) If the person who submits a declaration of compliance designs or modifies a small unmanned aircraft, that person must retain the information described in paragraph (a)(1) of this section for two years after the person submitted the declaration of compliance.\n(b) A person who submits a means of compliance under this subpart must retain and make available to the Administrator, upon request, and for as long as the means of compliance remains accepted, the detailed description of the means of compliance and justification showing how the means of compliance meets the requirements of §§ 107.120(a), for operations in Category 2, and 107.130(a), for operations in Category 3."
+  },
+  {
+   "part": "107",
+   "section": "107.200",
+   "heading": "107.200 Waiver policy and requirements.",
+   "subpart": "Subpart E—Waivers",
+   "text": "(a) The Administrator may issue a certificate of waiver authorizing a deviation from any regulation specified in § 107.205 if the Administrator finds that a proposed small UAS operation can safely be conducted under the terms of that certificate of waiver.\n(b) A request for a certificate of waiver must contain a complete description of the proposed operation and justification that establishes that the operation can safely be conducted under the terms of a certificate of waiver.\n(c) The Administrator may prescribe additional limitations that the Administrator considers necessary.\n(d) A person who receives a certificate of waiver issued under this section:\n(1) May deviate from the regulations of this part to the extent specified in the certificate of waiver; and\n(2) Must comply with any conditions or limitations that are specified in the certificate of waiver."
+  },
+  {
+   "part": "107",
+   "section": "107.205",
+   "heading": "107.205 List of regulations subject to waiver.",
+   "subpart": "Subpart E—Waivers",
+   "text": "A certificate of waiver issued pursuant to § 107.200 may authorize a deviation from the following regulations of this part:\n(a) Section 107.25—Operation from a moving vehicle or aircraft. However, no waiver of this provision will be issued to allow the carriage of property of another by aircraft for compensation or hire.\n(b) Section 107.29(a)(2) and (b)—Anti-collision light required for operations at night and during periods of civil twilight.\n(c) Section 107.31—Visual line of sight aircraft operation. However, no waiver of this provision will be issued to allow the carriage of property of another by aircraft for compensation or hire.\n(d) Section 107.33—Visual observer.\n(e) Section 107.35—Operation of multiple small unmanned aircraft systems.\n(f) Section 107.37(a)—Yielding the right of way.\n(g) Section 107.39—Operation over people.\n(h) Section 107.41—Operation in certain airspace.\n(i) Section 107.51—Operating limitations for small unmanned aircraft.\n(j) Section 107.145—Operations over moving vehicles."
+  }
+ ]
+}
