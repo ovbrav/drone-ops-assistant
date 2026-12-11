@@ -1,0 +1,13 @@
+{
+  "split": "all",
+  "mode": "bm25",
+  "k": 3,
+  "model": null,
+  "embed_model": null,
+  "n": 82,
+  "n_answerable": 72,
+  "n_unanswerable": 10,
+  "retrieval_hit": 72.2,
+  "retrieval_recall": 70.1,
+  "when": "2026-12-10 23:18"
+}

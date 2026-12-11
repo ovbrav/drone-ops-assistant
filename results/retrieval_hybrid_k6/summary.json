@@ -1,0 +1,13 @@
+{
+  "split": "all",
+  "mode": "hybrid",
+  "k": 6,
+  "model": null,
+  "embed_model": "text-embedding-nomic-embed-text-v1.5",
+  "n": 82,
+  "n_answerable": 72,
+  "n_unanswerable": 10,
+  "retrieval_hit": 94.4,
+  "retrieval_recall": 93.3,
+  "when": "2026-12-10 23:18"
+}

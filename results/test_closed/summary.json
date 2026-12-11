@@ -1,0 +1,23 @@
+{
+  "split": "test",
+  "mode": "closed",
+  "k": 6,
+  "model": "qwen3.8-27b-4bit",
+  "embed_model": null,
+  "n": 65,
+  "n_answerable": 57,
+  "n_unanswerable": 8,
+  "retrieval_hit": 0.0,
+  "retrieval_recall": 0.0,
+  "correct": 21.1,
+  "grounded": 0.0,
+  "citation_precision": null,
+  "abstain_accuracy": 50.0,
+  "false_refusals": 19.3,
+  "correct_project": 0.0,
+  "correct_rules": 26.7,
+  "median_seconds": 32.03,
+  "median_first_token_s": 0.18,
+  "median_tokens_per_s": 32.0,
+  "when": "2026-12-11 00:55"
+}
