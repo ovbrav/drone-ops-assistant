@@ -8,7 +8,48 @@ GO / NO-GO with the rule behind each problem.
 No cloud API: a local LLM in [LM Studio](https://lmstudio.ai) writes the answers, a local embedding
 model does the search, and nothing leaves the machine.
 
-<!-- demo GIF and results are filled in after the benchmark run on the Mac -->
+![demo](docs/demo.gif)
+
+*Real answers streamed from Qwen3.8 27B (4-bit) on an M5 Max, not sped up. The last question has no answer
+in the sources, so it refuses instead of guessing.*
+
+## Results
+
+On 65 held-out questions it had never been tuned on, the same local model goes from **21% correct with no
+retrieval to 77% correct with hybrid search**, and 75% are correct *and* cite the section that holds the
+answer. With no retrieval it cites nothing and makes things up on half the questions it can't answer;
+with retrieval it refuses 7 of 8 of those.
+
+![results](results/chart.png)
+
+| Setup (Qwen3.8 27B 4-bit, k = 6) | Correct | Correct + cites the right rule | Refuses when it should | Wrongly refuses | Right rule retrieved | Median time |
+|---|---|---|---|---|---|---|
+| No retrieval (closed book) | 21.1% | 0.0% | 50.0% | 19.3% | – | 32.0 s |
+| Keyword search (BM25) | 68.4% | 68.4% | 100.0% | 14.0% | 86.0% | 14.4 s |
+| Embedding search | 73.7% | 71.9% | 100.0% | 1.8% | 96.5% | 15.2 s |
+| **Hybrid (BM25 + embeddings)** | **77.2%** | **75.4%** | 87.5% | 3.5% | 93.0% | 15.4 s |
+
+- 57 answerable + 8 unanswerable test questions. By topic (hybrid): FAA rules 73%, my projects 92%.
+- 88% of citations point at a section that really contains the answer.
+- Speed on the M5 Max: first token in 1.6 s, 32 tokens/s, 15 s for a full answer including the
+  model's thinking. Search itself takes milliseconds.
+- k (chunks per question) was picked on the 17 dev questions before any test answer was read:
+  k = 3 gave 73%, k = 6 and k = 10 both 80% grounded, so the smaller one won. Full tables:
+  [results/SUMMARY.md](results/SUMMARY.md).
+
+### Where it fails (15 of 65 test questions)
+
+| Why | How many |
+|---|---|
+| The model "thought" until it hit the 1,024-token answer budget and never answered | 8 |
+| Same, but the answer was cut off partway | 2 |
+| The right section wasn't in the top 6, so it said "Not in my sources" (or nothing) | 4 |
+| Correct refusal, but not in the exact "Not in my sources." wording the grader wants | 1 |
+
+So two thirds of the misses aren't knowledge problems at all: the thinking budget is too small. Search
+alone finds the right section 94% of the time in the top 6 and 100% in the top 10
+([search-only table](results/SUMMARY.md)). That fix has to be chosen on the dev split and reported as a
+new run, since I've now read the test answers.
 
 ## What it knows
 
@@ -43,7 +84,7 @@ question ──► keyword search (BM25) ──┐
 4. **Preflight checker** (`droneops/preflight.py`). Plain if-statements, one per rule, so the GO/NO-GO
    never depends on the LLM. The LLM is only used (with `--brief`) to explain the findings.
 
-## Measuring it honestly
+## How it was measured
 
 `eval/questions.jsonl` has 82 questions: 57 about the rules, 15 about my projects, and 10 that the
 sources **can't** answer (e.g. "How much does it cost to register a drone?"), where the right reply is
@@ -96,6 +137,9 @@ Preflight: Night festival over the crowd  ->  NO-GO
 - Part 48 (registration) isn't in the sources yet, so registration questions get "Not in my sources."
 - The preflight checker covers Part 107 flights only; recreational flights are flagged, not checked.
 - The question set is small (82) and written by me, so differences of a few points are noise.
+- Answers are graded with regexes, which can be too strict (one correct refusal was marked wrong) or
+  too loose. I list every failure instead of hand-fixing the grader.
+- Benchmarked on the 4-bit model: the 8-bit one didn't fit in memory next to another model server.
 
 ## Project layout
 
