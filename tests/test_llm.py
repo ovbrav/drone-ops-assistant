@@ -55,3 +55,12 @@ def test_ask_end_to_end(server):
     assert a.cited_source_ids == [a.hits[0].chunk.source_id]
     prompt = server.requests[-1][1]["messages"][-1]["content"]
     assert prompt.startswith("Sources:") and "Question: How high can I fly?" in prompt
+
+
+def test_no_think_sends_both_switches(server):
+    msgs = [{"role": "system", "content": "Answer from sources."}, {"role": "user", "content": "hi"}]
+    LocalLLM("qwen-test-27b", base=server.base, no_think=True).chat(msgs)
+    req = [r for p, r in server.requests if p.endswith("/chat/completions")][-1]
+    assert req["messages"][0]["content"].endswith("/no_think")
+    assert req["chat_template_kwargs"] == {"enable_thinking": False}
+    assert msgs[0]["content"] == "Answer from sources."  # caller's messages untouched

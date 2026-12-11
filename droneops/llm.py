@@ -87,12 +87,25 @@ class LocalLLM:
     max_tokens: int = 1024
     timeout: float = 600
     extra: dict = field(default_factory=dict)
+    no_think: bool = False  # ask a Qwen-style thinking model to skip (or shorten) its reasoning
+
+    def _thinking_off(self, messages: list[dict]) -> tuple[list[dict], dict]:
+        """Both switches: LM Studio's MLX engine honours neither reliably on its own (see results/v2)."""
+        msgs = [dict(m) for m in messages]
+        if msgs and msgs[0].get("role") == "system":
+            msgs[0]["content"] = msgs[0]["content"] + "\n/no_think"
+        else:
+            msgs.insert(0, {"role": "system", "content": "/no_think"})
+        return msgs, {"chat_template_kwargs": {"enable_thinking": False}}
 
     def chat(self, messages: list[dict], on_token=None) -> ChatResult:
         """Stream a completion. on_token(str) is called per visible piece (for the live CLI)."""
+        off = {}
+        if self.no_think:
+            messages, off = self._thinking_off(messages)
         payload = {"model": self.model, "messages": messages, "temperature": self.temperature,
                    "max_tokens": self.max_tokens, "stream": True,
-                   "stream_options": {"include_usage": True}, **self.extra}
+                   "stream_options": {"include_usage": True}, **off, **self.extra}
         t0 = time.perf_counter()
         first = None
         parts: list[str] = []

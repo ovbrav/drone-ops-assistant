@@ -98,9 +98,11 @@ def main():
     ap.add_argument("--model")
     ap.add_argument("--embed-model")
     ap.add_argument("--out", default=str(ROOT / "docs" / "demo.gif"))
+    ap.add_argument("--max-tokens", type=int, default=1024)
+    ap.add_argument("--no-think", action="store_true", help="same as droneops --no-think")
     args = ap.parse_args()
     models = list_models()
-    llm = LocalLLM(pick_model(models, args.model, embedding=False))
+    llm = LocalLLM(pick_model(models, args.model, embedding=False), max_tokens=args.max_tokens, no_think=args.no_think)
     idx = Index.load(ROOT / "index")
     emb = LocalEmbedder(pick_model(models, args.embed_model or idx.embed_model, embedding=True)) \
         if idx.vectors is not None else None

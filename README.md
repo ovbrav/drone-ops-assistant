@@ -15,41 +15,65 @@ in the sources, so it refuses instead of guessing.*
 
 ## Results
 
-On 65 held-out questions it had never been tuned on, the same local model goes from **21% correct with no
-retrieval to 77% correct with hybrid search**, and 75% are correct *and* cite the section that holds the
-answer. With no retrieval it cites nothing and makes things up on half the questions it can't answer;
-with retrieval it refuses 7 of 8 of those.
+On 65 held-out test questions, the same local model goes from **26% correct with no retrieval to 95%
+correct with hybrid search**, and 93% are correct *and* cite the section that holds the answer (v2
+settings below). With no retrieval it cites nothing and makes things up; with retrieval it refuses
+every question its sources can't answer.
 
 ![results](results/chart.png)
 
+### v2 (current): thinking off, 3,072-token budget
+
 | Setup (Qwen3.8 27B 4-bit, k = 6) | Correct | Correct + cites the right rule | Refuses when it should | Wrongly refuses | Right rule retrieved | Median time |
+|---|---|---|---|---|---|---|
+| No retrieval (closed book) | 26.3% | 0.0% | 62.5% | 22.8% | – | 23.9 s |
+| Keyword search (BM25) | 80.7% | 80.7% | 87.5% | 14.0% | 86.0% | 13.0 s |
+| Embedding search | 96.5% | 94.7% | 100.0% | 3.5% | 96.5% | 13.4 s |
+| **Hybrid (BM25 + embeddings)** | **94.7%** | **93.0%** | 100.0% | 5.3% | 93.0% | 13.4 s |
+
+v1 lost two thirds of its misses to the 1,024-token budget: the model "thought" until it ran out and
+never answered. For v2 I compared two fixes on the 17 dev questions only (hybrid, k = 6): thinking on
+with a 3,072-token budget, and `--no-think` with the same budget. Both scored 93% grounded with no
+blank answers; `--no-think` was faster (median 10.4 s vs 13.0 s), so it won the tie. (LM Studio's MLX
+engine doesn't fully honour either "thinking off" switch on its own, so `--no-think` sends both
+`/no_think` and `enable_thinking: false`; it shortens the reasoning rather than removing it.)
+
+**Caveat:** v2 settings were chosen on dev only, but v1's test answers had been read before v2, so v2 is
+not a fully blind result. v1 below is the blind one.
+
+- 57 answerable + 8 unanswerable test questions. By topic (v2 hybrid): FAA rules 93%, my projects 100%.
+- Embedding search alone edges out hybrid on this test set (94.7% vs 93.0% grounded, one question);
+  hybrid stays the default because it was chosen on dev before the test runs.
+- Speed on the M5 Max: first token in 1.5 s, 32 tokens/s, 13 s median for a full answer. Search
+  itself takes milliseconds.
+
+### v1: thinking on, 1,024-token budget (blind)
+
+| Setup | Correct | Correct + cites the right rule | Refuses when it should | Wrongly refuses | Right rule retrieved | Median time |
 |---|---|---|---|---|---|---|
 | No retrieval (closed book) | 21.1% | 0.0% | 50.0% | 19.3% | – | 32.0 s |
 | Keyword search (BM25) | 68.4% | 68.4% | 100.0% | 14.0% | 86.0% | 14.4 s |
 | Embedding search | 73.7% | 71.9% | 100.0% | 1.8% | 96.5% | 15.2 s |
 | **Hybrid (BM25 + embeddings)** | **77.2%** | **75.4%** | 87.5% | 3.5% | 93.0% | 15.4 s |
 
-- 57 answerable + 8 unanswerable test questions. By topic (hybrid): FAA rules 73%, my projects 92%.
-- 88% of citations point at a section that really contains the answer.
-- Speed on the M5 Max: first token in 1.6 s, 32 tokens/s, 15 s for a full answer including the
-  model's thinking. Search itself takes milliseconds.
-- k (chunks per question) was picked on the 17 dev questions before any test answer was read:
-  k = 3 gave 73%, k = 6 and k = 10 both 80% grounded, so the smaller one won. Full tables:
-  [results/SUMMARY.md](results/SUMMARY.md).
+k (chunks per question) was picked on the dev questions before any test answer was read: k = 3 gave
+73%, k = 6 and k = 10 both 80% grounded, so the smaller one won. Full tables, including the dev runs:
+[results/SUMMARY.md](results/SUMMARY.md).
 
-### Where it fails (15 of 65 test questions)
+### Where it fails
 
-| Why | How many |
+v2 hybrid misses 4 of 65 test questions. All 4 are search misses (the right section wasn't in the top 6):
+
+| Question | What happened |
 |---|---|
-| The model "thought" until it hit the 1,024-token answer budget and never answered | 8 |
-| Same, but the answer was cut off partway | 2 |
-| The right section wasn't in the top 6, so it said "Not in my sources" (or nothing) | 4 |
-| Correct refusal, but not in the exact "Not in my sources." wording the grader wants | 1 |
+| Which Part 107 rules can be waived? | § 107.205 not retrieved, so "Not in my sources" |
+| Does Part 107 apply to recreational flyers under 44809? | § 107.1 not retrieved, so "Not in my sources" |
+| Since when has Remote ID been required? | § 89.105 not retrieved, so "Not in my sources" |
+| Remote ID broadcast module: can I fly beyond line of sight? | Correct "no", but it cited § 107.31 (also a valid rule) instead of the expected § 89.115 |
 
-So two thirds of the misses aren't knowledge problems at all: the thinking budget is too small. Search
-alone finds the right section 94% of the time in the top 6 and 100% in the top 10
-([search-only table](results/SUMMARY.md)). That fix has to be chosen on the dev split and reported as a
-new run, since I've now read the test answers.
+v1 hybrid missed 15: 10 ran out of the token budget (8 blank answers, 2 cut off), 4 were search misses,
+and 1 was a correct refusal the grader didn't accept because it wasn't worded "Not in my sources."
+The next gain is in search, not the model: these sections are found in the top 10 but not the top 6.
 
 ## What it knows
 

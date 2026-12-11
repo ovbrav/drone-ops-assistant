@@ -25,7 +25,8 @@ def _models(args) -> list[str]:
 def _llm(args, models=None) -> LocalLLM:
     models = models or _models(args)
     name = pick_model(models, args.model or os.environ.get("DRONEOPS_MODEL"), embedding=False)
-    return LocalLLM(name, base=args.base, temperature=args.temperature, max_tokens=args.max_tokens)
+    return LocalLLM(name, base=args.base, temperature=args.temperature, max_tokens=args.max_tokens,
+                    no_think=args.no_think)
 
 
 def _embedder(args, index: Index | None, models=None):
@@ -188,6 +189,8 @@ def main(argv=None):
     p.add_argument("--model", help="chat model id (substring ok); default: first loaded chat model")
     p.add_argument("--temperature", type=float, default=0.1)
     p.add_argument("--max-tokens", type=int, default=1024)
+    p.add_argument("--no-think", action="store_true",
+                   help="ask a thinking model (Qwen) to skip its reasoning: /no_think + enable_thinking=false")
     sub = p.add_subparsers(dest="cmd", required=True)
 
     sub.add_parser("models", help="list models the local server has").set_defaults(fn=cmd_models)

@@ -1,0 +1,23 @@
+{
+  "split": "dev",
+  "mode": "hybrid",
+  "k": 6,
+  "model": "qwen3.8-27b-4bit",
+  "embed_model": "text-embedding-nomic-embed-text-v1.5",
+  "n": 17,
+  "n_answerable": 15,
+  "n_unanswerable": 2,
+  "retrieval_hit": 100.0,
+  "retrieval_recall": 97.8,
+  "correct": 93.3,
+  "grounded": 93.3,
+  "citation_precision": 93.3,
+  "abstain_accuracy": 100.0,
+  "false_refusals": 0.0,
+  "correct_project": 100.0,
+  "correct_rules": 91.7,
+  "median_seconds": 10.35,
+  "median_first_token_s": 1.51,
+  "median_tokens_per_s": 31.8,
+  "when": "2026-12-11 02:58"
+}
