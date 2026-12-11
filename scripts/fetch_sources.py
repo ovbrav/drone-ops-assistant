@@ -6,6 +6,7 @@
 49 U.S.C. 44809 (data/sources/usc_49_44809.json) changes rarely and is kept as a static file.
 """
 import argparse
+import gzip
 import json
 import re
 import urllib.request
@@ -14,12 +15,14 @@ from pathlib import Path
 
 API = "https://www.ecfr.gov/api/versioner/v1"
 OUT = Path(__file__).resolve().parent.parent / "data" / "sources" / "ecfr_14cfr.json"
-UA = {"User-Agent": "droneops-fetch/0.1"}
+# The /full endpoint answers 406 unless the client accepts a compressed response.
+UA = {"User-Agent": "droneops-fetch/0.1", "Accept-Encoding": "gzip"}
 
 
 def get(url: str) -> bytes:
     with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=120) as r:
-        return r.read()
+        body = r.read()
+        return gzip.decompress(body) if r.headers.get("Content-Encoding") == "gzip" else body
 
 
 def text_of(el) -> str:
